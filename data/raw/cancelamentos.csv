@@ -1,0 +1,1515 @@
+﻿cancelamento_id,usuario_id,assinatura_id,plano,valor_mensal,motivo,data_cancelamento
+1,5,5,Premium Individual,21.9,Preço,2025-12-07
+2,10,10,Free,0.0,Pouco uso,2024-12-19
+3,12,12,Free,0.0,Pouco uso,2026-05-08
+4,13,13,Free,0.0,Preço,2026-05-02
+5,61,61,Premium Duo,27.9,Preço,2024-03-08
+6,66,66,Free,0.0,Preço,2024-11-25
+7,72,72,Free,0.0,Preço,2025-07-22
+8,76,76,Premium Duo,27.9,Outros,2026-05-13
+9,78,78,Universitário,11.9,Problemas técnicos,2025-02-24
+10,89,89,Premium Individual,21.9,Preço,2025-10-22
+11,91,91,Free,0.0,Concorrência,2025-11-13
+12,92,92,Premium Individual,21.9,Concorrência,2025-04-16
+13,101,101,Premium Individual,21.9,Concorrência,2026-05-18
+14,114,114,Free,0.0,Preço,2026-03-03
+15,124,124,Free,0.0,Pouco uso,2026-01-27
+16,130,130,Free,0.0,Preço,2025-04-29
+17,131,131,Premium Individual,21.9,Outros,2025-10-05
+18,146,146,Universitário,11.9,Pouco uso,2026-01-17
+19,156,156,Premium Individual,21.9,Outros,2025-06-23
+20,177,177,Premium Família,34.9,Concorrência,2026-05-19
+21,179,179,Free,0.0,Preço,2025-03-29
+22,181,181,Premium Individual,21.9,Pouco uso,2026-06-02
+23,182,182,Free,0.0,Concorrência,2025-12-06
+24,184,184,Free,0.0,Concorrência,2025-06-03
+25,193,193,Premium Individual,21.9,Preço,2024-10-27
+26,198,198,Free,0.0,Problemas técnicos,2026-03-23
+27,205,205,Free,0.0,Preço,2025-01-19
+28,215,215,Free,0.0,Pouco uso,2025-10-14
+29,221,221,Free,0.0,Pouco uso,2026-05-20
+30,222,222,Free,0.0,Problemas técnicos,2025-12-10
+31,228,228,Premium Individual,21.9,Problemas técnicos,2026-02-25
+32,237,237,Premium Individual,21.9,Outros,2025-11-08
+33,239,239,Free,0.0,Outros,2024-08-11
+34,241,241,Free,0.0,Concorrência,2025-12-18
+35,251,251,Free,0.0,Preço,2024-11-28
+36,252,252,Free,0.0,Preço,2026-03-24
+37,257,257,Free,0.0,Concorrência,2026-03-01
+38,277,277,Free,0.0,Preço,2024-08-08
+39,282,282,Premium Individual,21.9,Preço,2026-03-24
+40,284,284,Free,0.0,Pouco uso,2025-12-11
+41,289,289,Free,0.0,Pouco uso,2025-03-29
+42,301,301,Premium Individual,21.9,Concorrência,2026-04-17
+43,309,309,Premium Individual,21.9,Preço,2025-03-03
+44,310,310,Free,0.0,Outros,2025-10-26
+45,318,318,Premium Individual,21.9,Preço,2025-04-27
+46,324,324,Premium Individual,21.9,Preço,2026-02-18
+47,325,325,Premium Individual,21.9,Preço,2025-12-21
+48,328,328,Premium Individual,21.9,Preço,2025-10-09
+49,332,332,Free,0.0,Pouco uso,2026-03-30
+50,336,336,Premium Individual,21.9,Preço,2026-03-26
+51,345,345,Premium Individual,21.9,Pouco uso,2023-11-28
+52,346,346,Free,0.0,Preço,2023-08-06
+53,352,352,Free,0.0,Outros,2025-04-17
+54,370,370,Free,0.0,Problemas técnicos,2026-01-15
+55,383,383,Free,0.0,Problemas técnicos,2025-11-03
+56,392,392,Free,0.0,Problemas técnicos,2026-02-23
+57,394,394,Free,0.0,Problemas técnicos,2025-10-10
+58,405,405,Free,0.0,Concorrência,2026-04-22
+59,416,416,Premium Individual,21.9,Preço,2026-03-11
+60,432,432,Free,0.0,Concorrência,2026-05-07
+61,435,435,Free,0.0,Concorrência,2025-09-17
+62,436,436,Free,0.0,Concorrência,2026-03-13
+63,445,445,Free,0.0,Concorrência,2026-05-01
+64,447,447,Free,0.0,Concorrência,2025-10-02
+65,448,448,Free,0.0,Concorrência,2026-04-19
+66,453,453,Free,0.0,Concorrência,2024-07-23
+67,456,456,Premium Individual,21.9,Concorrência,2025-11-24
+68,459,459,Free,0.0,Preço,2026-04-26
+69,463,463,Free,0.0,Preço,2025-09-18
+70,471,471,Free,0.0,Concorrência,2026-04-12
+71,479,479,Free,0.0,Preço,2024-04-14
+72,491,491,Free,0.0,Concorrência,2024-11-23
+73,537,537,Premium Duo,27.9,Outros,2025-06-16
+74,573,573,Premium Família,34.9,Pouco uso,2024-06-15
+75,579,579,Premium Individual,21.9,Outros,2025-08-30
+76,580,580,Premium Individual,21.9,Concorrência,2026-02-03
+77,588,588,Premium Individual,21.9,Concorrência,2025-10-31
+78,589,589,Free,0.0,Preço,2025-03-01
+79,603,603,Free,0.0,Pouco uso,2026-04-07
+80,609,609,Free,0.0,Pouco uso,2026-05-01
+81,613,613,Free,0.0,Outros,2026-02-27
+82,618,618,Free,0.0,Problemas técnicos,2026-04-22
+83,635,635,Free,0.0,Concorrência,2026-05-19
+84,639,639,Free,0.0,Pouco uso,2026-03-06
+85,649,649,Free,0.0,Concorrência,2026-05-30
+86,653,653,Universitário,11.9,Outros,2025-12-26
+87,654,654,Premium Duo,27.9,Outros,2025-07-15
+88,657,657,Free,0.0,Concorrência,2026-05-20
+89,659,659,Universitário,11.9,Preço,2026-05-03
+90,660,660,Free,0.0,Concorrência,2026-03-22
+91,665,665,Free,0.0,Concorrência,2025-04-23
+92,668,668,Premium Individual,21.9,Concorrência,2025-05-31
+93,669,669,Universitário,11.9,Concorrência,2026-02-02
+94,672,672,Free,0.0,Concorrência,2026-05-25
+95,681,681,Free,0.0,Preço,2026-02-08
+96,682,682,Premium Individual,21.9,Preço,2025-03-29
+97,692,692,Premium Individual,21.9,Pouco uso,2025-05-06
+98,699,699,Free,0.0,Preço,2023-11-18
+99,703,703,Premium Individual,21.9,Preço,2025-02-09
+100,709,709,Free,0.0,Outros,2025-10-10
+101,712,712,Premium Individual,21.9,Concorrência,2026-03-20
+102,724,724,Premium Duo,27.9,Problemas técnicos,2025-08-26
+103,727,727,Universitário,11.9,Pouco uso,2026-05-30
+104,729,729,Premium Individual,21.9,Problemas técnicos,2025-11-24
+105,737,737,Premium Individual,21.9,Pouco uso,2025-07-23
+106,742,742,Free,0.0,Outros,2024-08-11
+107,744,744,Free,0.0,Concorrência,2025-08-11
+108,747,747,Free,0.0,Preço,2025-10-07
+109,753,753,Premium Individual,21.9,Pouco uso,2026-04-12
+110,767,767,Free,0.0,Pouco uso,2026-04-02
+111,799,799,Premium Individual,21.9,Pouco uso,2025-12-06
+112,806,806,Free,0.0,Preço,2025-07-07
+113,824,824,Premium Individual,21.9,Pouco uso,2026-03-26
+114,825,825,Premium Individual,21.9,Outros,2025-10-16
+115,826,826,Premium Individual,21.9,Pouco uso,2026-04-24
+116,829,829,Premium Individual,21.9,Outros,2026-04-21
+117,839,839,Free,0.0,Preço,2025-12-19
+118,842,842,Free,0.0,Problemas técnicos,2025-09-13
+119,848,848,Premium Duo,27.9,Pouco uso,2026-03-26
+120,863,863,Free,0.0,Concorrência,2026-03-15
+121,877,877,Free,0.0,Preço,2025-08-20
+122,879,879,Free,0.0,Pouco uso,2025-07-03
+123,891,891,Premium Individual,21.9,Preço,2025-08-02
+124,895,895,Free,0.0,Pouco uso,2025-12-13
+125,899,899,Free,0.0,Pouco uso,2026-05-26
+126,900,900,Free,0.0,Problemas técnicos,2026-06-02
+127,902,902,Premium Individual,21.9,Preço,2026-05-19
+128,913,913,Free,0.0,Pouco uso,2025-07-29
+129,919,919,Premium Individual,21.9,Problemas técnicos,2023-09-24
+130,923,923,Premium Individual,21.9,Pouco uso,2024-01-22
+131,937,937,Free,0.0,Preço,2026-04-24
+132,946,946,Free,0.0,Outros,2025-12-02
+133,963,963,Free,0.0,Preço,2025-09-14
+134,967,967,Premium Individual,21.9,Preço,2026-02-26
+135,976,976,Free,0.0,Preço,2025-09-24
+136,993,993,Premium Individual,21.9,Pouco uso,2026-01-11
+137,1000,1000,Premium Individual,21.9,Pouco uso,2026-04-10
+138,1013,1013,Free,0.0,Concorrência,2025-11-16
+139,1016,1016,Premium Individual,21.9,Concorrência,2025-07-28
+140,1018,1018,Universitário,11.9,Preço,2026-05-24
+141,1020,1020,Premium Individual,21.9,Preço,2026-01-21
+142,1028,1028,Free,0.0,Pouco uso,2026-05-21
+143,1031,1031,Free,0.0,Concorrência,2024-01-08
+144,1035,1035,Free,0.0,Preço,2026-04-19
+145,1041,1041,Premium Individual,21.9,Preço,2025-04-15
+146,1047,1047,Free,0.0,Outros,2026-03-05
+147,1051,1051,Premium Duo,27.9,Outros,2024-12-29
+148,1052,1052,Free,0.0,Preço,2026-05-17
+149,1059,1059,Premium Individual,21.9,Pouco uso,2026-05-08
+150,1061,1061,Free,0.0,Preço,2025-05-08
+151,1065,1065,Free,0.0,Concorrência,2025-10-06
+152,1070,1070,Free,0.0,Pouco uso,2024-05-28
+153,1072,1072,Premium Individual,21.9,Problemas técnicos,2025-07-31
+154,1080,1080,Premium Individual,21.9,Preço,2026-05-29
+155,1093,1093,Premium Individual,21.9,Concorrência,2026-05-16
+156,1103,1103,Free,0.0,Concorrência,2026-02-10
+157,1112,1112,Free,0.0,Pouco uso,2025-05-02
+158,1118,1118,Free,0.0,Pouco uso,2025-05-26
+159,1119,1119,Free,0.0,Concorrência,2025-06-10
+160,1123,1123,Premium Individual,21.9,Preço,2025-08-12
+161,1130,1130,Universitário,11.9,Preço,2024-04-14
+162,1142,1142,Universitário,11.9,Pouco uso,2026-02-08
+163,1144,1144,Free,0.0,Concorrência,2025-11-02
+164,1146,1146,Free,0.0,Problemas técnicos,2025-09-04
+165,1149,1149,Premium Individual,21.9,Preço,2026-03-24
+166,1161,1161,Premium Duo,27.9,Preço,2025-12-17
+167,1162,1162,Free,0.0,Preço,2023-12-20
+168,1164,1164,Free,0.0,Pouco uso,2026-04-02
+169,1178,1178,Free,0.0,Preço,2025-03-19
+170,1181,1181,Free,0.0,Pouco uso,2026-02-03
+171,1187,1187,Free,0.0,Pouco uso,2025-11-15
+172,1190,1190,Premium Individual,21.9,Problemas técnicos,2026-04-25
+173,1196,1196,Free,0.0,Problemas técnicos,2026-04-03
+174,1197,1197,Free,0.0,Preço,2024-07-09
+175,1199,1199,Premium Individual,21.9,Preço,2026-05-27
+176,1202,1202,Free,0.0,Preço,2026-01-20
+177,1214,1214,Free,0.0,Preço,2025-11-27
+178,1228,1228,Free,0.0,Outros,2026-01-20
+179,1233,1233,Free,0.0,Preço,2025-10-13
+180,1236,1236,Free,0.0,Preço,2026-02-12
+181,1237,1237,Free,0.0,Preço,2026-05-31
+182,1238,1238,Free,0.0,Problemas técnicos,2025-05-31
+183,1253,1253,Universitário,11.9,Problemas técnicos,2025-12-09
+184,1255,1255,Free,0.0,Preço,2025-07-24
+185,1266,1266,Premium Individual,21.9,Concorrência,2026-01-23
+186,1267,1267,Premium Individual,21.9,Concorrência,2026-04-01
+187,1284,1284,Free,0.0,Outros,2026-02-26
+188,1292,1292,Free,0.0,Problemas técnicos,2026-05-04
+189,1297,1297,Free,0.0,Concorrência,2025-01-31
+190,1304,1304,Free,0.0,Preço,2024-07-03
+191,1309,1309,Free,0.0,Concorrência,2025-08-12
+192,1334,1334,Free,0.0,Concorrência,2026-05-25
+193,1337,1337,Premium Individual,21.9,Preço,2024-08-02
+194,1347,1347,Free,0.0,Preço,2025-09-22
+195,1368,1368,Free,0.0,Concorrência,2025-10-01
+196,1375,1375,Free,0.0,Concorrência,2024-10-17
+197,1379,1379,Premium Individual,21.9,Preço,2025-07-18
+198,1393,1393,Free,0.0,Concorrência,2024-12-05
+199,1401,1401,Free,0.0,Preço,2025-05-20
+200,1406,1406,Free,0.0,Preço,2025-06-20
+201,1412,1412,Free,0.0,Concorrência,2025-10-08
+202,1414,1414,Free,0.0,Concorrência,2025-04-21
+203,1419,1419,Free,0.0,Preço,2025-11-13
+204,1428,1428,Free,0.0,Concorrência,2025-09-24
+205,1432,1432,Free,0.0,Pouco uso,2025-02-14
+206,1448,1448,Free,0.0,Preço,2026-01-19
+207,1451,1451,Free,0.0,Concorrência,2025-01-27
+208,1454,1454,Free,0.0,Pouco uso,2025-06-28
+209,1456,1456,Free,0.0,Pouco uso,2025-07-20
+210,1463,1463,Premium Individual,21.9,Concorrência,2024-11-24
+211,1464,1464,Free,0.0,Preço,2026-03-15
+212,1468,1468,Free,0.0,Preço,2026-05-14
+213,1475,1475,Premium Individual,21.9,Pouco uso,2025-03-13
+214,1482,1482,Premium Individual,21.9,Preço,2025-06-19
+215,1489,1489,Free,0.0,Pouco uso,2026-02-02
+216,1492,1492,Free,0.0,Preço,2023-11-21
+217,1508,1508,Free,0.0,Preço,2026-05-31
+218,1510,1510,Premium Duo,27.9,Preço,2025-11-17
+219,1515,1515,Premium Duo,27.9,Pouco uso,2026-02-27
+220,1544,1544,Free,0.0,Pouco uso,2026-02-13
+221,1547,1547,Premium Família,34.9,Preço,2025-07-15
+222,1555,1555,Free,0.0,Pouco uso,2026-02-24
+223,1571,1571,Premium Duo,27.9,Concorrência,2026-02-27
+224,1575,1575,Free,0.0,Problemas técnicos,2026-05-31
+225,1577,1577,Free,0.0,Outros,2025-07-12
+226,1586,1586,Premium Individual,21.9,Concorrência,2026-04-12
+227,1588,1588,Premium Duo,27.9,Concorrência,2025-07-24
+228,1594,1594,Premium Duo,27.9,Pouco uso,2024-08-11
+229,1608,1608,Free,0.0,Preço,2025-09-03
+230,1629,1629,Premium Individual,21.9,Outros,2025-11-03
+231,1647,1647,Free,0.0,Concorrência,2026-05-11
+232,1648,1648,Universitário,11.9,Pouco uso,2024-03-08
+233,1650,1650,Universitário,11.9,Preço,2025-10-03
+234,1659,1659,Free,0.0,Concorrência,2025-09-08
+235,1669,1669,Free,0.0,Outros,2024-03-17
+236,1675,1675,Free,0.0,Concorrência,2026-01-09
+237,1682,1682,Free,0.0,Problemas técnicos,2025-08-12
+238,1685,1685,Free,0.0,Preço,2025-08-22
+239,1693,1693,Premium Duo,27.9,Pouco uso,2024-02-05
+240,1713,1713,Free,0.0,Pouco uso,2025-04-24
+241,1717,1717,Free,0.0,Pouco uso,2026-05-05
+242,1722,1722,Premium Individual,21.9,Preço,2026-02-15
+243,1730,1730,Free,0.0,Preço,2026-01-10
+244,1742,1742,Premium Individual,21.9,Problemas técnicos,2026-03-14
+245,1749,1749,Universitário,11.9,Preço,2024-04-24
+246,1763,1763,Free,0.0,Concorrência,2025-12-20
+247,1769,1769,Free,0.0,Preço,2026-01-21
+248,1771,1771,Free,0.0,Concorrência,2024-11-14
+249,1772,1772,Premium Individual,21.9,Preço,2026-04-22
+250,1780,1780,Free,0.0,Preço,2024-02-22
+251,1801,1801,Premium Individual,21.9,Concorrência,2024-10-12
+252,1803,1803,Free,0.0,Concorrência,2026-03-13
+253,1806,1806,Universitário,11.9,Outros,2026-04-09
+254,1814,1814,Premium Individual,21.9,Concorrência,2025-08-09
+255,1824,1824,Free,0.0,Outros,2025-02-13
+256,1827,1827,Premium Individual,21.9,Preço,2024-06-27
+257,1841,1841,Free,0.0,Preço,2026-02-01
+258,1852,1852,Free,0.0,Outros,2026-03-30
+259,1860,1860,Free,0.0,Outros,2026-05-19
+260,1864,1864,Free,0.0,Preço,2026-01-22
+261,1866,1866,Free,0.0,Concorrência,2026-03-01
+262,1878,1878,Free,0.0,Preço,2026-02-06
+263,1879,1879,Free,0.0,Preço,2024-10-02
+264,1883,1883,Universitário,11.9,Concorrência,2026-01-02
+265,1887,1887,Free,0.0,Preço,2025-03-26
+266,1894,1894,Premium Individual,21.9,Pouco uso,2024-12-12
+267,1895,1895,Free,0.0,Preço,2026-05-27
+268,1901,1901,Free,0.0,Problemas técnicos,2025-10-03
+269,1907,1907,Free,0.0,Preço,2026-01-18
+270,1910,1910,Free,0.0,Preço,2025-04-24
+271,1916,1916,Free,0.0,Concorrência,2026-01-12
+272,1918,1918,Free,0.0,Concorrência,2026-03-22
+273,1922,1922,Premium Individual,21.9,Concorrência,2024-12-08
+274,1932,1932,Free,0.0,Concorrência,2026-02-24
+275,1943,1943,Free,0.0,Concorrência,2025-10-07
+276,1947,1947,Premium Individual,21.9,Problemas técnicos,2024-11-10
+277,1959,1959,Free,0.0,Concorrência,2026-03-28
+278,1961,1961,Universitário,11.9,Pouco uso,2026-03-20
+279,1981,1981,Free,0.0,Problemas técnicos,2026-03-12
+280,1985,1985,Premium Individual,21.9,Preço,2026-01-13
+281,1987,1987,Free,0.0,Preço,2026-05-12
+282,1990,1990,Free,0.0,Preço,2026-05-11
+283,1995,1995,Free,0.0,Preço,2026-05-26
+284,2002,2002,Free,0.0,Preço,2024-11-27
+285,2003,2003,Free,0.0,Outros,2024-12-21
+286,2025,2025,Free,0.0,Preço,2024-10-05
+287,2027,2027,Free,0.0,Preço,2024-09-30
+288,2045,2045,Universitário,11.9,Outros,2024-01-11
+289,2046,2046,Free,0.0,Preço,2025-05-26
+290,2050,2050,Free,0.0,Concorrência,2024-05-26
+291,2051,2051,Universitário,11.9,Preço,2023-12-24
+292,2057,2057,Universitário,11.9,Preço,2025-07-25
+293,2076,2076,Free,0.0,Preço,2026-05-11
+294,2079,2079,Premium Individual,21.9,Pouco uso,2026-02-11
+295,2090,2090,Premium Individual,21.9,Concorrência,2025-03-16
+296,2096,2096,Universitário,11.9,Preço,2026-05-15
+297,2110,2110,Premium Individual,21.9,Outros,2026-04-06
+298,2125,2125,Free,0.0,Preço,2024-06-06
+299,2127,2127,Free,0.0,Pouco uso,2025-07-31
+300,2139,2139,Free,0.0,Pouco uso,2024-01-14
+301,2143,2143,Free,0.0,Pouco uso,2025-02-21
+302,2158,2158,Free,0.0,Problemas técnicos,2026-02-25
+303,2159,2159,Premium Individual,21.9,Concorrência,2025-03-29
+304,2161,2161,Premium Individual,21.9,Concorrência,2025-04-21
+305,2166,2166,Free,0.0,Preço,2026-05-28
+306,2183,2183,Premium Duo,27.9,Pouco uso,2023-12-27
+307,2185,2185,Free,0.0,Preço,2025-10-13
+308,2198,2198,Free,0.0,Preço,2026-04-07
+309,2202,2202,Universitário,11.9,Pouco uso,2025-05-08
+310,2210,2210,Free,0.0,Pouco uso,2025-04-23
+311,2212,2212,Premium Individual,21.9,Preço,2025-05-15
+312,2214,2214,Premium Individual,21.9,Outros,2026-03-16
+313,2216,2216,Universitário,11.9,Concorrência,2025-05-10
+314,2235,2235,Free,0.0,Problemas técnicos,2026-04-24
+315,2237,2237,Free,0.0,Preço,2025-08-13
+316,2242,2242,Free,0.0,Pouco uso,2025-10-18
+317,2243,2243,Free,0.0,Preço,2025-03-25
+318,2263,2263,Premium Individual,21.9,Concorrência,2026-05-23
+319,2266,2266,Universitário,11.9,Outros,2025-10-26
+320,2271,2271,Premium Individual,21.9,Concorrência,2026-03-13
+321,2282,2282,Free,0.0,Concorrência,2025-09-28
+322,2290,2290,Free,0.0,Concorrência,2026-02-12
+323,2303,2303,Universitário,11.9,Preço,2024-08-31
+324,2313,2313,Premium Individual,21.9,Preço,2026-05-26
+325,2352,2352,Free,0.0,Pouco uso,2025-03-18
+326,2361,2361,Universitário,11.9,Outros,2025-02-11
+327,2366,2366,Free,0.0,Concorrência,2026-05-15
+328,2377,2377,Premium Família,34.9,Preço,2024-05-03
+329,2383,2383,Universitário,11.9,Pouco uso,2026-02-13
+330,2391,2391,Free,0.0,Pouco uso,2026-02-11
+331,2402,2402,Premium Individual,21.9,Pouco uso,2026-03-27
+332,2403,2403,Free,0.0,Preço,2026-01-23
+333,2406,2406,Universitário,11.9,Problemas técnicos,2025-04-22
+334,2408,2408,Universitário,11.9,Preço,2026-04-06
+335,2414,2414,Free,0.0,Concorrência,2026-02-16
+336,2416,2416,Free,0.0,Pouco uso,2026-03-23
+337,2417,2417,Free,0.0,Concorrência,2025-10-13
+338,2424,2424,Premium Individual,21.9,Preço,2026-02-21
+339,2431,2431,Free,0.0,Concorrência,2026-02-06
+340,2440,2440,Premium Individual,21.9,Pouco uso,2025-12-23
+341,2442,2442,Free,0.0,Preço,2026-01-16
+342,2446,2446,Universitário,11.9,Problemas técnicos,2025-07-04
+343,2449,2449,Free,0.0,Preço,2026-03-09
+344,2451,2451,Free,0.0,Outros,2026-05-14
+345,2456,2456,Free,0.0,Preço,2025-09-20
+346,2459,2459,Free,0.0,Concorrência,2024-04-13
+347,2461,2461,Premium Individual,21.9,Preço,2025-09-23
+348,2470,2470,Free,0.0,Preço,2026-05-29
+349,2478,2478,Premium Individual,21.9,Preço,2025-10-05
+350,2484,2484,Free,0.0,Preço,2025-05-18
+351,2490,2490,Free,0.0,Preço,2026-05-26
+352,2499,2499,Free,0.0,Preço,2024-07-18
+353,2500,2500,Free,0.0,Outros,2025-11-03
+354,2540,2540,Premium Individual,21.9,Concorrência,2025-10-30
+355,2543,2543,Free,0.0,Preço,2025-04-17
+356,2545,2545,Free,0.0,Pouco uso,2025-08-31
+357,2547,2547,Universitário,11.9,Preço,2025-12-20
+358,2549,2549,Free,0.0,Preço,2026-06-02
+359,2555,2555,Premium Individual,21.9,Preço,2024-11-04
+360,2559,2559,Free,0.0,Pouco uso,2025-05-24
+361,2561,2561,Free,0.0,Concorrência,2025-08-12
+362,2564,2564,Free,0.0,Concorrência,2024-08-30
+363,2566,2566,Premium Individual,21.9,Pouco uso,2026-05-18
+364,2571,2571,Universitário,11.9,Problemas técnicos,2025-03-27
+365,2572,2572,Premium Individual,21.9,Concorrência,2026-02-08
+366,2596,2596,Free,0.0,Concorrência,2026-01-25
+367,2603,2603,Free,0.0,Concorrência,2026-01-09
+368,2604,2604,Premium Individual,21.9,Preço,2025-07-31
+369,2612,2612,Free,0.0,Preço,2025-12-09
+370,2617,2617,Free,0.0,Pouco uso,2026-02-21
+371,2619,2619,Premium Individual,21.9,Problemas técnicos,2024-12-01
+372,2641,2641,Free,0.0,Pouco uso,2026-06-02
+373,2649,2649,Free,0.0,Pouco uso,2025-12-10
+374,2658,2658,Free,0.0,Pouco uso,2026-05-17
+375,2674,2674,Free,0.0,Concorrência,2025-10-14
+376,2682,2682,Free,0.0,Problemas técnicos,2025-09-23
+377,2689,2689,Universitário,11.9,Pouco uso,2026-05-19
+378,2713,2713,Premium Individual,21.9,Pouco uso,2026-02-09
+379,2731,2731,Premium Individual,21.9,Preço,2026-06-01
+380,2732,2732,Free,0.0,Problemas técnicos,2026-01-16
+381,2744,2744,Free,0.0,Outros,2024-08-14
+382,2752,2752,Premium Duo,27.9,Problemas técnicos,2024-10-23
+383,2754,2754,Premium Duo,27.9,Preço,2026-03-31
+384,2758,2758,Free,0.0,Preço,2026-03-23
+385,2760,2760,Free,0.0,Concorrência,2024-10-03
+386,2761,2761,Premium Individual,21.9,Preço,2024-03-24
+387,2764,2764,Free,0.0,Concorrência,2024-04-08
+388,2769,2769,Free,0.0,Preço,2026-05-31
+389,2771,2771,Premium Individual,21.9,Concorrência,2026-06-03
+390,2777,2777,Free,0.0,Preço,2026-03-28
+391,2784,2784,Premium Individual,21.9,Concorrência,2025-07-06
+392,2800,2800,Free,0.0,Concorrência,2025-01-26
+393,2802,2802,Premium Individual,21.9,Problemas técnicos,2025-01-21
+394,2844,2844,Premium Individual,21.9,Preço,2026-05-14
+395,2850,2850,Premium Individual,21.9,Problemas técnicos,2026-03-17
+396,2853,2853,Free,0.0,Problemas técnicos,2026-01-20
+397,2854,2854,Free,0.0,Pouco uso,2024-09-23
+398,2861,2861,Free,0.0,Pouco uso,2026-02-04
+399,2862,2862,Premium Individual,21.9,Pouco uso,2025-05-21
+400,2867,2867,Free,0.0,Concorrência,2025-06-23
+401,2870,2870,Free,0.0,Preço,2026-05-18
+402,2875,2875,Premium Individual,21.9,Concorrência,2025-01-18
+403,2887,2887,Free,0.0,Pouco uso,2024-09-21
+404,2893,2893,Free,0.0,Outros,2026-03-31
+405,2894,2894,Premium Individual,21.9,Pouco uso,2025-10-07
+406,2899,2899,Free,0.0,Pouco uso,2025-12-07
+407,2908,2908,Free,0.0,Pouco uso,2024-12-06
+408,2911,2911,Free,0.0,Concorrência,2025-09-25
+409,2915,2915,Premium Individual,21.9,Preço,2026-05-13
+410,2920,2920,Free,0.0,Preço,2026-01-05
+411,2921,2921,Free,0.0,Concorrência,2025-12-25
+412,2924,2924,Premium Individual,21.9,Concorrência,2024-06-17
+413,2934,2934,Premium Individual,21.9,Pouco uso,2025-09-18
+414,2940,2940,Premium Individual,21.9,Pouco uso,2025-07-18
+415,2941,2941,Premium Individual,21.9,Preço,2025-05-12
+416,2946,2946,Free,0.0,Preço,2026-02-18
+417,2951,2951,Free,0.0,Concorrência,2026-04-01
+418,2978,2978,Premium Individual,21.9,Concorrência,2025-05-16
+419,2979,2979,Free,0.0,Pouco uso,2026-05-27
+420,2997,2997,Premium Individual,21.9,Preço,2026-03-20
+421,2999,2999,Universitário,11.9,Outros,2025-10-13
+422,3004,3004,Free,0.0,Preço,2026-05-24
+423,3014,3014,Free,0.0,Preço,2025-09-12
+424,3022,3022,Free,0.0,Pouco uso,2026-04-11
+425,3032,3032,Free,0.0,Concorrência,2025-11-06
+426,3054,3054,Premium Individual,21.9,Concorrência,2026-05-17
+427,3059,3059,Universitário,11.9,Pouco uso,2024-03-16
+428,3062,3062,Free,0.0,Preço,2026-02-26
+429,3070,3070,Free,0.0,Pouco uso,2026-04-04
+430,3073,3073,Premium Duo,27.9,Preço,2026-04-11
+431,3085,3085,Premium Individual,21.9,Preço,2025-11-28
+432,3092,3092,Free,0.0,Preço,2025-02-07
+433,3095,3095,Premium Individual,21.9,Pouco uso,2026-05-30
+434,3105,3105,Free,0.0,Concorrência,2025-06-27
+435,3106,3106,Premium Individual,21.9,Preço,2025-09-28
+436,3115,3115,Premium Individual,21.9,Preço,2024-06-23
+437,3119,3119,Premium Família,34.9,Concorrência,2023-07-24
+438,3134,3134,Free,0.0,Concorrência,2026-04-27
+439,3144,3144,Premium Individual,21.9,Outros,2025-10-21
+440,3155,3155,Premium Duo,27.9,Preço,2026-03-22
+441,3164,3164,Premium Individual,21.9,Problemas técnicos,2026-05-06
+442,3176,3176,Premium Individual,21.9,Problemas técnicos,2026-01-25
+443,3182,3182,Free,0.0,Concorrência,2025-06-23
+444,3187,3187,Free,0.0,Pouco uso,2026-06-02
+445,3205,3205,Premium Individual,21.9,Concorrência,2026-04-04
+446,3211,3211,Free,0.0,Pouco uso,2025-08-15
+447,3212,3212,Universitário,11.9,Concorrência,2025-07-12
+448,3214,3214,Free,0.0,Preço,2024-05-17
+449,3216,3216,Free,0.0,Pouco uso,2024-12-09
+450,3217,3217,Universitário,11.9,Concorrência,2025-06-05
+451,3228,3228,Free,0.0,Outros,2025-04-26
+452,3229,3229,Universitário,11.9,Preço,2025-12-29
+453,3241,3241,Free,0.0,Preço,2025-04-29
+454,3245,3245,Free,0.0,Concorrência,2026-02-28
+455,3246,3246,Universitário,11.9,Concorrência,2026-05-31
+456,3259,3259,Premium Individual,21.9,Pouco uso,2025-04-15
+457,3261,3261,Free,0.0,Pouco uso,2026-03-10
+458,3274,3274,Free,0.0,Concorrência,2026-05-24
+459,3285,3285,Free,0.0,Concorrência,2025-03-31
+460,3286,3286,Free,0.0,Preço,2025-09-20
+461,3290,3290,Free,0.0,Outros,2025-12-20
+462,3292,3292,Premium Individual,21.9,Concorrência,2024-02-04
+463,3320,3320,Free,0.0,Outros,2026-05-26
+464,3330,3330,Free,0.0,Preço,2025-04-19
+465,3331,3331,Free,0.0,Concorrência,2025-12-02
+466,3336,3336,Free,0.0,Concorrência,2024-07-29
+467,3339,3339,Free,0.0,Problemas técnicos,2025-05-03
+468,3342,3342,Premium Individual,21.9,Preço,2026-03-16
+469,3343,3343,Free,0.0,Preço,2026-04-03
+470,3372,3372,Premium Individual,21.9,Concorrência,2024-07-06
+471,3376,3376,Free,0.0,Preço,2026-05-27
+472,3379,3379,Free,0.0,Concorrência,2026-04-17
+473,3383,3383,Premium Individual,21.9,Concorrência,2026-03-10
+474,3384,3384,Free,0.0,Preço,2024-12-05
+475,3391,3391,Free,0.0,Outros,2026-05-25
+476,3397,3397,Premium Individual,21.9,Preço,2025-08-23
+477,3399,3399,Free,0.0,Preço,2024-10-27
+478,3403,3403,Premium Individual,21.9,Preço,2026-05-22
+479,3406,3406,Free,0.0,Pouco uso,2023-07-12
+480,3409,3409,Universitário,11.9,Preço,2025-05-29
+481,3410,3410,Free,0.0,Problemas técnicos,2025-05-23
+482,3411,3411,Free,0.0,Pouco uso,2025-01-17
+483,3418,3418,Free,0.0,Preço,2025-02-18
+484,3423,3423,Free,0.0,Concorrência,2025-10-09
+485,3425,3425,Premium Individual,21.9,Pouco uso,2026-03-13
+486,3427,3427,Free,0.0,Preço,2026-02-18
+487,3435,3435,Free,0.0,Pouco uso,2026-01-05
+488,3441,3441,Free,0.0,Preço,2025-05-23
+489,3443,3443,Free,0.0,Concorrência,2026-05-15
+490,3457,3457,Premium Individual,21.9,Concorrência,2025-01-03
+491,3470,3470,Free,0.0,Pouco uso,2025-07-23
+492,3482,3482,Free,0.0,Pouco uso,2026-02-05
+493,3486,3486,Universitário,11.9,Preço,2025-09-10
+494,3499,3499,Free,0.0,Concorrência,2026-03-12
+495,3505,3505,Premium Individual,21.9,Preço,2026-05-13
+496,3507,3507,Free,0.0,Pouco uso,2026-05-09
+497,3523,3523,Free,0.0,Preço,2026-01-04
+498,3525,3525,Free,0.0,Concorrência,2026-05-17
+499,3531,3531,Free,0.0,Preço,2025-06-30
+500,3532,3532,Free,0.0,Preço,2025-10-03
+501,3534,3534,Free,0.0,Concorrência,2025-09-06
+502,3538,3538,Free,0.0,Pouco uso,2025-11-30
+503,3558,3558,Premium Individual,21.9,Concorrência,2026-05-04
+504,3559,3559,Free,0.0,Concorrência,2023-10-09
+505,3562,3562,Free,0.0,Preço,2026-04-18
+506,3563,3563,Universitário,11.9,Preço,2025-07-10
+507,3582,3582,Free,0.0,Concorrência,2025-07-12
+508,3585,3585,Premium Duo,27.9,Concorrência,2026-05-01
+509,3587,3587,Free,0.0,Problemas técnicos,2025-01-31
+510,3588,3588,Free,0.0,Concorrência,2026-01-08
+511,3590,3590,Premium Família,34.9,Pouco uso,2025-08-23
+512,3597,3597,Premium Individual,21.9,Concorrência,2026-01-21
+513,3598,3598,Free,0.0,Pouco uso,2026-05-25
+514,3603,3603,Premium Individual,21.9,Preço,2024-12-17
+515,3605,3605,Free,0.0,Preço,2025-08-17
+516,3607,3607,Free,0.0,Problemas técnicos,2026-01-20
+517,3612,3612,Premium Família,34.9,Pouco uso,2026-03-27
+518,3613,3613,Premium Duo,27.9,Problemas técnicos,2025-03-18
+519,3617,3617,Free,0.0,Problemas técnicos,2025-09-03
+520,3621,3621,Universitário,11.9,Preço,2025-07-18
+521,3631,3631,Free,0.0,Concorrência,2024-05-09
+522,3632,3632,Premium Individual,21.9,Pouco uso,2026-04-20
+523,3644,3644,Premium Individual,21.9,Pouco uso,2026-05-18
+524,3647,3647,Free,0.0,Preço,2026-04-30
+525,3649,3649,Free,0.0,Preço,2025-01-08
+526,3652,3652,Premium Individual,21.9,Problemas técnicos,2025-10-03
+527,3656,3656,Premium Individual,21.9,Preço,2026-03-06
+528,3658,3658,Free,0.0,Concorrência,2025-12-05
+529,3661,3661,Premium Individual,21.9,Concorrência,2025-05-23
+530,3662,3662,Free,0.0,Concorrência,2026-04-02
+531,3666,3666,Premium Duo,27.9,Concorrência,2025-04-26
+532,3667,3667,Universitário,11.9,Preço,2025-09-29
+533,3691,3691,Free,0.0,Preço,2025-10-18
+534,3697,3697,Premium Duo,27.9,Preço,2025-05-06
+535,3700,3700,Premium Duo,27.9,Preço,2025-11-28
+536,3711,3711,Premium Duo,27.9,Pouco uso,2025-10-14
+537,3713,3713,Free,0.0,Problemas técnicos,2025-10-14
+538,3729,3729,Universitário,11.9,Pouco uso,2026-04-13
+539,3740,3740,Free,0.0,Preço,2025-03-03
+540,3744,3744,Premium Família,34.9,Preço,2025-12-19
+541,3746,3746,Premium Individual,21.9,Preço,2026-03-11
+542,3747,3747,Free,0.0,Preço,2025-08-05
+543,3749,3749,Free,0.0,Pouco uso,2024-06-21
+544,3751,3751,Free,0.0,Concorrência,2026-01-27
+545,3756,3756,Premium Individual,21.9,Preço,2026-01-08
+546,3757,3757,Free,0.0,Preço,2025-03-21
+547,3767,3767,Free,0.0,Preço,2025-11-28
+548,3773,3773,Premium Individual,21.9,Preço,2026-04-17
+549,3775,3775,Free,0.0,Problemas técnicos,2024-12-19
+550,3781,3781,Free,0.0,Pouco uso,2026-04-04
+551,3786,3786,Free,0.0,Concorrência,2026-02-05
+552,3789,3789,Free,0.0,Concorrência,2024-11-15
+553,3793,3793,Free,0.0,Preço,2025-04-25
+554,3807,3807,Free,0.0,Concorrência,2026-05-17
+555,3810,3810,Universitário,11.9,Preço,2026-04-24
+556,3815,3815,Free,0.0,Preço,2025-08-23
+557,3825,3825,Premium Individual,21.9,Pouco uso,2026-04-19
+558,3832,3832,Free,0.0,Preço,2026-05-08
+559,3838,3838,Free,0.0,Problemas técnicos,2026-05-18
+560,3846,3846,Premium Duo,27.9,Problemas técnicos,2026-05-29
+561,3860,3860,Premium Família,34.9,Pouco uso,2025-01-12
+562,3862,3862,Free,0.0,Pouco uso,2026-04-05
+563,3874,3874,Premium Individual,21.9,Pouco uso,2026-05-23
+564,3883,3883,Free,0.0,Concorrência,2025-12-12
+565,3889,3889,Free,0.0,Pouco uso,2025-09-28
+566,3890,3890,Free,0.0,Pouco uso,2024-09-29
+567,3907,3907,Premium Individual,21.9,Preço,2024-09-08
+568,3922,3922,Premium Individual,21.9,Pouco uso,2026-01-16
+569,3925,3925,Premium Individual,21.9,Outros,2025-12-16
+570,3929,3929,Free,0.0,Pouco uso,2026-04-22
+571,3943,3943,Free,0.0,Pouco uso,2024-08-23
+572,3946,3946,Free,0.0,Problemas técnicos,2024-08-07
+573,3947,3947,Free,0.0,Concorrência,2026-05-22
+574,3960,3960,Free,0.0,Preço,2024-05-11
+575,3975,3975,Free,0.0,Preço,2025-12-18
+576,3979,3979,Free,0.0,Preço,2025-07-24
+577,3998,3998,Premium Individual,21.9,Preço,2025-06-01
+578,4015,4015,Free,0.0,Concorrência,2024-04-07
+579,4024,4024,Premium Individual,21.9,Preço,2026-04-14
+580,4032,4032,Universitário,11.9,Preço,2025-08-28
+581,4040,4040,Free,0.0,Preço,2025-07-24
+582,4043,4043,Free,0.0,Concorrência,2023-12-02
+583,4046,4046,Premium Individual,21.9,Preço,2026-05-01
+584,4050,4050,Free,0.0,Preço,2026-03-05
+585,4055,4055,Free,0.0,Preço,2025-12-07
+586,4060,4060,Free,0.0,Preço,2026-02-27
+587,4061,4061,Free,0.0,Preço,2026-05-06
+588,4066,4066,Free,0.0,Problemas técnicos,2025-03-03
+589,4068,4068,Premium Individual,21.9,Pouco uso,2023-10-16
+590,4073,4073,Free,0.0,Preço,2026-01-04
+591,4081,4081,Premium Duo,27.9,Pouco uso,2025-09-04
+592,4089,4089,Free,0.0,Concorrência,2025-08-19
+593,4093,4093,Free,0.0,Preço,2026-05-29
+594,4095,4095,Free,0.0,Problemas técnicos,2026-01-09
+595,4098,4098,Free,0.0,Pouco uso,2026-05-23
+596,4100,4100,Free,0.0,Concorrência,2026-04-28
+597,4104,4104,Free,0.0,Pouco uso,2026-03-13
+598,4105,4105,Free,0.0,Concorrência,2026-05-26
+599,4111,4111,Premium Individual,21.9,Outros,2026-05-30
+600,4112,4112,Premium Individual,21.9,Preço,2024-11-29
+601,4116,4116,Free,0.0,Concorrência,2025-10-04
+602,4120,4120,Free,0.0,Pouco uso,2026-05-26
+603,4131,4131,Free,0.0,Concorrência,2026-01-08
+604,4132,4132,Premium Duo,27.9,Concorrência,2025-10-29
+605,4140,4140,Free,0.0,Concorrência,2025-12-19
+606,4143,4143,Free,0.0,Concorrência,2026-03-19
+607,4157,4157,Free,0.0,Concorrência,2024-07-18
+608,4161,4161,Premium Individual,21.9,Problemas técnicos,2025-06-19
+609,4165,4165,Universitário,11.9,Preço,2026-05-23
+610,4172,4172,Free,0.0,Concorrência,2024-08-21
+611,4179,4179,Free,0.0,Preço,2026-05-08
+612,4183,4183,Premium Individual,21.9,Preço,2025-05-12
+613,4191,4191,Free,0.0,Preço,2026-03-06
+614,4193,4193,Free,0.0,Concorrência,2024-10-08
+615,4195,4195,Free,0.0,Problemas técnicos,2025-12-01
+616,4206,4206,Free,0.0,Preço,2025-09-07
+617,4210,4210,Free,0.0,Pouco uso,2026-04-15
+618,4223,4223,Universitário,11.9,Pouco uso,2025-07-10
+619,4231,4231,Free,0.0,Concorrência,2026-05-15
+620,4266,4266,Premium Individual,21.9,Preço,2026-01-19
+621,4268,4268,Universitário,11.9,Preço,2025-05-15
+622,4272,4272,Universitário,11.9,Preço,2026-02-06
+623,4287,4287,Free,0.0,Problemas técnicos,2026-04-24
+624,4301,4301,Free,0.0,Problemas técnicos,2026-03-28
+625,4314,4314,Free,0.0,Preço,2025-06-18
+626,4317,4317,Premium Família,34.9,Concorrência,2025-10-26
+627,4325,4325,Free,0.0,Concorrência,2025-12-23
+628,4326,4326,Free,0.0,Problemas técnicos,2025-07-28
+629,4334,4334,Universitário,11.9,Pouco uso,2026-05-29
+630,4336,4336,Premium Individual,21.9,Preço,2025-08-23
+631,4345,4345,Premium Duo,27.9,Concorrência,2026-03-05
+632,4346,4346,Universitário,11.9,Concorrência,2025-08-12
+633,4359,4359,Free,0.0,Concorrência,2026-03-22
+634,4361,4361,Premium Individual,21.9,Concorrência,2024-04-24
+635,4379,4379,Free,0.0,Pouco uso,2025-09-27
+636,4380,4380,Free,0.0,Preço,2025-05-25
+637,4382,4382,Free,0.0,Preço,2024-08-10
+638,4384,4384,Premium Individual,21.9,Concorrência,2024-08-22
+639,4405,4405,Free,0.0,Pouco uso,2026-02-02
+640,4417,4417,Premium Individual,21.9,Preço,2026-02-21
+641,4430,4430,Premium Individual,21.9,Preço,2025-11-11
+642,4438,4438,Free,0.0,Pouco uso,2026-05-02
+643,4440,4440,Premium Individual,21.9,Preço,2026-04-28
+644,4443,4443,Free,0.0,Preço,2025-07-26
+645,4445,4445,Premium Individual,21.9,Preço,2026-03-28
+646,4448,4448,Premium Individual,21.9,Pouco uso,2026-04-02
+647,4449,4449,Free,0.0,Pouco uso,2025-10-14
+648,4457,4457,Free,0.0,Pouco uso,2025-10-08
+649,4460,4460,Universitário,11.9,Pouco uso,2026-01-13
+650,4465,4465,Free,0.0,Concorrência,2025-12-13
+651,4470,4470,Premium Individual,21.9,Pouco uso,2024-10-12
+652,4506,4506,Premium Individual,21.9,Preço,2025-01-26
+653,4518,4518,Universitário,11.9,Outros,2025-07-15
+654,4525,4525,Free,0.0,Concorrência,2026-01-01
+655,4532,4532,Premium Individual,21.9,Preço,2024-09-16
+656,4541,4541,Free,0.0,Outros,2025-09-13
+657,4546,4546,Free,0.0,Problemas técnicos,2025-08-18
+658,4553,4553,Premium Individual,21.9,Pouco uso,2026-02-10
+659,4563,4563,Premium Individual,21.9,Outros,2026-05-22
+660,4568,4568,Premium Individual,21.9,Pouco uso,2025-11-25
+661,4569,4569,Free,0.0,Preço,2026-04-19
+662,4572,4572,Premium Individual,21.9,Preço,2025-06-17
+663,4577,4577,Free,0.0,Preço,2026-02-14
+664,4591,4591,Premium Duo,27.9,Concorrência,2024-10-14
+665,4595,4595,Free,0.0,Preço,2024-11-17
+666,4610,4610,Free,0.0,Preço,2026-05-31
+667,4612,4612,Free,0.0,Concorrência,2025-06-06
+668,4617,4617,Premium Individual,21.9,Concorrência,2025-06-12
+669,4629,4629,Premium Individual,21.9,Preço,2026-04-30
+670,4630,4630,Premium Individual,21.9,Outros,2025-12-06
+671,4632,4632,Free,0.0,Preço,2026-03-20
+672,4633,4633,Premium Individual,21.9,Outros,2025-11-16
+673,4646,4646,Free,0.0,Pouco uso,2026-05-23
+674,4654,4654,Premium Individual,21.9,Concorrência,2026-05-25
+675,4659,4659,Free,0.0,Pouco uso,2026-04-23
+676,4676,4676,Free,0.0,Preço,2025-08-15
+677,4682,4682,Free,0.0,Pouco uso,2026-02-06
+678,4685,4685,Premium Família,34.9,Concorrência,2026-03-20
+679,4686,4686,Premium Individual,21.9,Problemas técnicos,2026-04-22
+680,4700,4700,Free,0.0,Outros,2026-02-04
+681,4706,4706,Premium Individual,21.9,Preço,2024-12-18
+682,4709,4709,Premium Individual,21.9,Preço,2025-08-28
+683,4719,4719,Free,0.0,Preço,2026-02-26
+684,4723,4723,Free,0.0,Preço,2025-09-18
+685,4724,4724,Universitário,11.9,Concorrência,2026-04-16
+686,4735,4735,Premium Individual,21.9,Pouco uso,2025-05-25
+687,4737,4737,Free,0.0,Preço,2024-11-19
+688,4742,4742,Free,0.0,Preço,2026-04-30
+689,4744,4744,Free,0.0,Pouco uso,2025-07-26
+690,4765,4765,Premium Individual,21.9,Preço,2025-11-06
+691,4771,4771,Premium Duo,27.9,Pouco uso,2025-09-23
+692,4779,4779,Free,0.0,Pouco uso,2025-08-31
+693,4782,4782,Free,0.0,Pouco uso,2025-08-29
+694,4793,4793,Free,0.0,Concorrência,2025-04-25
+695,4797,4797,Free,0.0,Pouco uso,2024-12-17
+696,4822,4822,Free,0.0,Concorrência,2025-08-21
+697,4823,4823,Free,0.0,Outros,2025-12-20
+698,4827,4827,Free,0.0,Concorrência,2026-05-05
+699,4828,4828,Free,0.0,Pouco uso,2026-02-16
+700,4835,4835,Free,0.0,Preço,2025-12-20
+701,4838,4838,Free,0.0,Pouco uso,2023-09-24
+702,4839,4839,Free,0.0,Pouco uso,2025-08-06
+703,4842,4842,Universitário,11.9,Concorrência,2026-05-26
+704,4851,4851,Free,0.0,Preço,2026-05-25
+705,4853,4853,Free,0.0,Pouco uso,2026-04-13
+706,4863,4863,Premium Individual,21.9,Pouco uso,2024-05-22
+707,4866,4866,Free,0.0,Pouco uso,2025-12-12
+708,4880,4880,Universitário,11.9,Concorrência,2025-06-15
+709,4884,4884,Free,0.0,Concorrência,2024-10-24
+710,4893,4893,Free,0.0,Preço,2026-03-25
+711,4894,4894,Free,0.0,Problemas técnicos,2025-09-04
+712,4895,4895,Free,0.0,Problemas técnicos,2025-12-28
+713,4896,4896,Universitário,11.9,Pouco uso,2025-03-20
+714,4900,4900,Free,0.0,Preço,2026-05-22
+715,4904,4904,Premium Individual,21.9,Preço,2026-04-09
+716,4911,4911,Free,0.0,Preço,2025-11-11
+717,4922,4922,Free,0.0,Preço,2025-05-06
+718,4923,4923,Free,0.0,Concorrência,2025-11-26
+719,4929,4929,Free,0.0,Pouco uso,2025-11-07
+720,4935,4935,Premium Individual,21.9,Problemas técnicos,2024-05-07
+721,4936,4936,Free,0.0,Concorrência,2026-01-02
+722,4943,4943,Premium Individual,21.9,Concorrência,2025-10-06
+723,4945,4945,Free,0.0,Outros,2024-08-26
+724,4948,4948,Free,0.0,Concorrência,2025-01-04
+725,4949,4949,Premium Individual,21.9,Preço,2024-06-19
+726,4951,4951,Premium Individual,21.9,Concorrência,2024-05-29
+727,4953,4953,Premium Individual,21.9,Pouco uso,2026-04-06
+728,4968,4968,Premium Família,34.9,Concorrência,2026-05-05
+729,4975,4975,Free,0.0,Preço,2025-10-12
+730,4976,4976,Free,0.0,Pouco uso,2025-09-16
+731,4986,4986,Premium Individual,21.9,Preço,2025-03-03
+732,4994,4994,Free,0.0,Preço,2025-08-27
+733,4999,4999,Free,0.0,Preço,2025-10-01
+734,5004,5004,Universitário,11.9,Pouco uso,2024-10-11
+735,5012,5012,Free,0.0,Preço,2026-02-14
+736,5014,5014,Free,0.0,Preço,2024-10-16
+737,5026,5026,Free,0.0,Preço,2025-04-17
+738,5033,5033,Free,0.0,Preço,2024-10-26
+739,5037,5037,Free,0.0,Pouco uso,2025-09-27
+740,5047,5047,Free,0.0,Preço,2024-07-08
+741,5049,5049,Free,0.0,Concorrência,2026-02-22
+742,5050,5050,Premium Individual,21.9,Preço,2024-11-12
+743,5051,5051,Premium Individual,21.9,Pouco uso,2024-05-22
+744,5074,5074,Premium Individual,21.9,Concorrência,2025-02-16
+745,5075,5075,Free,0.0,Concorrência,2026-05-09
+746,5079,5079,Free,0.0,Preço,2025-11-17
+747,5086,5086,Premium Individual,21.9,Pouco uso,2025-10-03
+748,5088,5088,Free,0.0,Problemas técnicos,2026-06-02
+749,5089,5089,Universitário,11.9,Preço,2023-09-08
+750,5091,5091,Free,0.0,Concorrência,2025-11-05
+751,5093,5093,Free,0.0,Preço,2025-11-07
+752,5095,5095,Free,0.0,Concorrência,2026-03-05
+753,5096,5096,Free,0.0,Preço,2025-10-09
+754,5097,5097,Free,0.0,Concorrência,2024-06-02
+755,5105,5105,Premium Duo,27.9,Concorrência,2026-05-31
+756,5113,5113,Free,0.0,Concorrência,2025-02-27
+757,5114,5114,Free,0.0,Pouco uso,2024-01-31
+758,5116,5116,Premium Individual,21.9,Concorrência,2026-01-12
+759,5118,5118,Free,0.0,Concorrência,2026-01-09
+760,5130,5130,Free,0.0,Preço,2026-05-12
+761,5131,5131,Premium Individual,21.9,Concorrência,2024-11-21
+762,5142,5142,Free,0.0,Pouco uso,2024-11-10
+763,5143,5143,Free,0.0,Concorrência,2025-06-23
+764,5148,5148,Premium Individual,21.9,Problemas técnicos,2024-11-11
+765,5151,5151,Free,0.0,Pouco uso,2024-10-29
+766,5158,5158,Free,0.0,Preço,2026-02-12
+767,5161,5161,Premium Individual,21.9,Preço,2025-10-22
+768,5174,5174,Premium Individual,21.9,Concorrência,2024-05-10
+769,5186,5186,Free,0.0,Concorrência,2025-07-07
+770,5199,5199,Free,0.0,Preço,2026-06-03
+771,5202,5202,Free,0.0,Problemas técnicos,2025-03-24
+772,5203,5203,Free,0.0,Concorrência,2025-05-31
+773,5206,5206,Free,0.0,Concorrência,2024-03-08
+774,5215,5215,Free,0.0,Preço,2025-11-24
+775,5219,5219,Free,0.0,Pouco uso,2026-05-18
+776,5234,5234,Premium Duo,27.9,Outros,2024-08-07
+777,5242,5242,Free,0.0,Preço,2025-09-05
+778,5243,5243,Free,0.0,Pouco uso,2026-02-24
+779,5249,5249,Free,0.0,Concorrência,2024-07-24
+780,5252,5252,Premium Individual,21.9,Preço,2025-05-20
+781,5254,5254,Universitário,11.9,Pouco uso,2024-07-25
+782,5269,5269,Premium Individual,21.9,Preço,2026-05-25
+783,5278,5278,Free,0.0,Problemas técnicos,2025-12-25
+784,5279,5279,Free,0.0,Preço,2026-02-09
+785,5285,5285,Free,0.0,Pouco uso,2026-03-22
+786,5287,5287,Free,0.0,Preço,2026-04-15
+787,5288,5288,Premium Duo,27.9,Preço,2025-11-07
+788,5289,5289,Free,0.0,Preço,2024-12-06
+789,5296,5296,Premium Duo,27.9,Preço,2025-07-11
+790,5297,5297,Universitário,11.9,Concorrência,2026-03-05
+791,5302,5302,Free,0.0,Preço,2025-03-12
+792,5309,5309,Free,0.0,Concorrência,2026-03-08
+793,5314,5314,Free,0.0,Preço,2026-02-09
+794,5321,5321,Free,0.0,Pouco uso,2026-02-26
+795,5324,5324,Free,0.0,Preço,2026-06-02
+796,5325,5325,Premium Individual,21.9,Concorrência,2025-11-04
+797,5329,5329,Premium Individual,21.9,Preço,2024-12-08
+798,5332,5332,Premium Duo,27.9,Concorrência,2025-09-14
+799,5359,5359,Premium Individual,21.9,Concorrência,2026-01-30
+800,5367,5367,Free,0.0,Outros,2025-09-19
+801,5370,5370,Premium Individual,21.9,Preço,2025-01-06
+802,5371,5371,Free,0.0,Outros,2026-04-18
+803,5384,5384,Free,0.0,Problemas técnicos,2025-01-22
+804,5388,5388,Free,0.0,Concorrência,2025-10-20
+805,5391,5391,Free,0.0,Concorrência,2026-03-10
+806,5397,5397,Free,0.0,Outros,2025-09-29
+807,5408,5408,Premium Individual,21.9,Concorrência,2025-09-22
+808,5411,5411,Free,0.0,Preço,2025-03-07
+809,5415,5415,Premium Individual,21.9,Pouco uso,2026-05-24
+810,5419,5419,Premium Individual,21.9,Problemas técnicos,2026-06-03
+811,5430,5430,Free,0.0,Problemas técnicos,2024-12-08
+812,5432,5432,Universitário,11.9,Preço,2025-05-30
+813,5435,5435,Premium Individual,21.9,Concorrência,2025-09-01
+814,5447,5447,Free,0.0,Preço,2025-12-27
+815,5452,5452,Universitário,11.9,Preço,2025-11-23
+816,5453,5453,Free,0.0,Problemas técnicos,2026-02-26
+817,5457,5457,Free,0.0,Concorrência,2025-03-07
+818,5464,5464,Premium Duo,27.9,Preço,2025-07-25
+819,5471,5471,Free,0.0,Preço,2025-12-16
+820,5485,5485,Free,0.0,Concorrência,2024-05-10
+821,5491,5491,Free,0.0,Concorrência,2025-11-01
+822,5495,5495,Premium Individual,21.9,Concorrência,2025-07-24
+823,5506,5506,Free,0.0,Pouco uso,2025-07-13
+824,5510,5510,Free,0.0,Preço,2026-02-19
+825,5511,5511,Universitário,11.9,Concorrência,2026-03-08
+826,5517,5517,Premium Duo,27.9,Concorrência,2026-04-18
+827,5521,5521,Universitário,11.9,Pouco uso,2026-06-02
+828,5522,5522,Free,0.0,Preço,2025-01-30
+829,5531,5531,Premium Família,34.9,Pouco uso,2025-05-18
+830,5534,5534,Premium Individual,21.9,Outros,2025-08-25
+831,5536,5536,Free,0.0,Preço,2025-10-26
+832,5545,5545,Premium Individual,21.9,Outros,2025-11-02
+833,5560,5560,Premium Individual,21.9,Pouco uso,2024-11-10
+834,5567,5567,Free,0.0,Preço,2026-03-08
+835,5571,5571,Free,0.0,Pouco uso,2026-03-31
+836,5574,5574,Free,0.0,Preço,2026-04-14
+837,5579,5579,Premium Individual,21.9,Concorrência,2026-04-28
+838,5582,5582,Premium Individual,21.9,Preço,2025-10-08
+839,5590,5590,Premium Individual,21.9,Concorrência,2026-03-15
+840,5604,5604,Free,0.0,Problemas técnicos,2026-01-31
+841,5609,5609,Free,0.0,Concorrência,2026-01-16
+842,5626,5626,Free,0.0,Concorrência,2024-05-08
+843,5633,5633,Free,0.0,Concorrência,2026-03-10
+844,5637,5637,Premium Duo,27.9,Preço,2025-01-24
+845,5638,5638,Free,0.0,Pouco uso,2025-10-19
+846,5660,5660,Premium Individual,21.9,Concorrência,2025-03-21
+847,5668,5668,Premium Individual,21.9,Outros,2024-12-07
+848,5677,5677,Free,0.0,Problemas técnicos,2025-09-20
+849,5681,5681,Universitário,11.9,Pouco uso,2026-05-27
+850,5683,5683,Premium Individual,21.9,Preço,2026-02-16
+851,5691,5691,Free,0.0,Pouco uso,2025-09-29
+852,5699,5699,Premium Individual,21.9,Concorrência,2024-03-02
+853,5706,5706,Free,0.0,Preço,2025-10-18
+854,5713,5713,Free,0.0,Preço,2025-02-10
+855,5716,5716,Free,0.0,Preço,2026-05-06
+856,5728,5728,Universitário,11.9,Pouco uso,2026-03-24
+857,5734,5734,Free,0.0,Preço,2024-12-31
+858,5747,5747,Premium Duo,27.9,Preço,2026-05-04
+859,5754,5754,Free,0.0,Concorrência,2025-05-04
+860,5757,5757,Universitário,11.9,Pouco uso,2026-04-29
+861,5763,5763,Premium Individual,21.9,Concorrência,2026-05-15
+862,5764,5764,Free,0.0,Outros,2026-02-06
+863,5766,5766,Free,0.0,Pouco uso,2025-09-04
+864,5772,5772,Premium Individual,21.9,Concorrência,2026-03-25
+865,5776,5776,Free,0.0,Pouco uso,2026-04-17
+866,5778,5778,Free,0.0,Preço,2026-03-18
+867,5781,5781,Premium Duo,27.9,Problemas técnicos,2026-05-27
+868,5785,5785,Premium Individual,21.9,Concorrência,2025-03-19
+869,5787,5787,Free,0.0,Outros,2026-03-29
+870,5791,5791,Premium Individual,21.9,Pouco uso,2026-01-31
+871,5799,5799,Free,0.0,Pouco uso,2026-03-17
+872,5802,5802,Free,0.0,Concorrência,2026-05-28
+873,5803,5803,Free,0.0,Pouco uso,2024-09-16
+874,5815,5815,Premium Individual,21.9,Pouco uso,2025-06-10
+875,5820,5820,Free,0.0,Outros,2025-05-08
+876,5822,5822,Free,0.0,Problemas técnicos,2025-11-18
+877,5826,5826,Free,0.0,Preço,2025-07-08
+878,5829,5829,Free,0.0,Preço,2025-06-29
+879,5837,5837,Universitário,11.9,Concorrência,2026-02-02
+880,5844,5844,Free,0.0,Preço,2026-01-13
+881,5846,5846,Premium Individual,21.9,Pouco uso,2024-04-23
+882,5854,5854,Free,0.0,Preço,2026-04-03
+883,5863,5863,Premium Duo,27.9,Concorrência,2026-02-01
+884,5869,5869,Free,0.0,Concorrência,2024-07-26
+885,5870,5870,Free,0.0,Outros,2025-12-24
+886,5875,5875,Premium Individual,21.9,Concorrência,2025-10-30
+887,5895,5895,Free,0.0,Problemas técnicos,2025-07-10
+888,5899,5899,Free,0.0,Problemas técnicos,2023-12-18
+889,5904,5904,Free,0.0,Concorrência,2024-06-01
+890,5906,5906,Free,0.0,Pouco uso,2025-08-28
+891,5910,5910,Free,0.0,Concorrência,2025-12-15
+892,5911,5911,Free,0.0,Preço,2026-05-25
+893,5920,5920,Premium Individual,21.9,Concorrência,2026-04-18
+894,5936,5936,Universitário,11.9,Problemas técnicos,2025-05-28
+895,5944,5944,Premium Individual,21.9,Pouco uso,2026-01-05
+896,5947,5947,Free,0.0,Concorrência,2026-04-20
+897,5954,5954,Premium Individual,21.9,Pouco uso,2025-11-21
+898,5964,5964,Free,0.0,Concorrência,2024-12-06
+899,5970,5970,Premium Individual,21.9,Outros,2026-03-09
+900,5975,5975,Free,0.0,Concorrência,2025-11-19
+901,5982,5982,Free,0.0,Concorrência,2026-04-22
+902,5983,5983,Premium Duo,27.9,Problemas técnicos,2026-05-21
+903,5993,5993,Free,0.0,Preço,2024-08-06
+904,5998,5998,Premium Individual,21.9,Preço,2024-10-21
+905,6008,6008,Free,0.0,Pouco uso,2025-12-16
+906,6013,6013,Free,0.0,Concorrência,2025-02-28
+907,6014,6014,Free,0.0,Concorrência,2026-04-28
+908,6016,6016,Free,0.0,Preço,2026-01-18
+909,6020,6020,Free,0.0,Concorrência,2026-03-08
+910,6021,6021,Free,0.0,Preço,2025-07-17
+911,6035,6035,Free,0.0,Concorrência,2026-04-01
+912,6042,6042,Premium Individual,21.9,Outros,2026-02-25
+913,6048,6048,Premium Individual,21.9,Preço,2024-09-17
+914,6050,6050,Free,0.0,Concorrência,2026-02-16
+915,6054,6054,Universitário,11.9,Pouco uso,2026-05-25
+916,6060,6060,Free,0.0,Concorrência,2024-04-29
+917,6080,6080,Free,0.0,Concorrência,2023-08-28
+918,6085,6085,Free,0.0,Problemas técnicos,2025-10-08
+919,6094,6094,Free,0.0,Pouco uso,2024-02-27
+920,6098,6098,Premium Individual,21.9,Preço,2025-08-04
+921,6101,6101,Universitário,11.9,Concorrência,2025-12-24
+922,6105,6105,Premium Individual,21.9,Concorrência,2025-10-23
+923,6117,6117,Free,0.0,Preço,2026-05-27
+924,6122,6122,Free,0.0,Concorrência,2026-02-11
+925,6124,6124,Premium Individual,21.9,Preço,2026-02-24
+926,6126,6126,Free,0.0,Concorrência,2026-06-03
+927,6131,6131,Premium Família,34.9,Pouco uso,2025-07-02
+928,6137,6137,Free,0.0,Preço,2026-04-08
+929,6152,6152,Free,0.0,Concorrência,2026-04-24
+930,6157,6157,Premium Individual,21.9,Preço,2026-03-01
+931,6164,6164,Premium Individual,21.9,Concorrência,2026-03-24
+932,6167,6167,Free,0.0,Pouco uso,2026-05-21
+933,6179,6179,Premium Individual,21.9,Preço,2025-09-25
+934,6188,6188,Premium Individual,21.9,Pouco uso,2026-01-26
+935,6189,6189,Universitário,11.9,Pouco uso,2024-01-31
+936,6197,6197,Free,0.0,Outros,2026-05-03
+937,6199,6199,Free,0.0,Concorrência,2025-10-25
+938,6200,6200,Free,0.0,Pouco uso,2025-07-20
+939,6210,6210,Free,0.0,Preço,2026-05-25
+940,6215,6215,Premium Duo,27.9,Pouco uso,2026-04-07
+941,6219,6219,Universitário,11.9,Pouco uso,2024-12-14
+942,6224,6224,Free,0.0,Preço,2025-08-06
+943,6227,6227,Universitário,11.9,Concorrência,2026-06-02
+944,6233,6233,Premium Individual,21.9,Pouco uso,2026-06-03
+945,6234,6234,Free,0.0,Preço,2026-05-12
+946,6237,6237,Free,0.0,Pouco uso,2026-05-01
+947,6248,6248,Free,0.0,Pouco uso,2025-05-14
+948,6262,6262,Universitário,11.9,Pouco uso,2025-05-06
+949,6279,6279,Premium Individual,21.9,Preço,2026-06-03
+950,6281,6281,Free,0.0,Problemas técnicos,2025-10-16
+951,6283,6283,Free,0.0,Problemas técnicos,2026-06-02
+952,6285,6285,Free,0.0,Preço,2025-02-08
+953,6288,6288,Premium Individual,21.9,Outros,2026-05-09
+954,6296,6296,Premium Individual,21.9,Pouco uso,2026-03-02
+955,6297,6297,Free,0.0,Pouco uso,2025-06-24
+956,6298,6298,Premium Individual,21.9,Preço,2026-05-17
+957,6313,6313,Free,0.0,Outros,2025-05-04
+958,6316,6316,Free,0.0,Problemas técnicos,2026-02-14
+959,6319,6319,Free,0.0,Preço,2025-02-28
+960,6338,6338,Premium Individual,21.9,Pouco uso,2026-05-22
+961,6341,6341,Free,0.0,Pouco uso,2025-12-02
+962,6344,6344,Free,0.0,Preço,2026-04-14
+963,6350,6350,Free,0.0,Pouco uso,2025-02-16
+964,6353,6353,Premium Individual,21.9,Preço,2025-02-02
+965,6354,6354,Free,0.0,Preço,2024-12-20
+966,6361,6361,Free,0.0,Concorrência,2024-10-19
+967,6364,6364,Free,0.0,Problemas técnicos,2025-11-28
+968,6375,6375,Free,0.0,Problemas técnicos,2026-04-24
+969,6377,6377,Free,0.0,Preço,2025-04-27
+970,6382,6382,Free,0.0,Concorrência,2026-01-19
+971,6383,6383,Free,0.0,Preço,2025-07-13
+972,6388,6388,Free,0.0,Pouco uso,2025-09-22
+973,6401,6401,Premium Individual,21.9,Preço,2025-02-26
+974,6402,6402,Premium Individual,21.9,Pouco uso,2026-04-08
+975,6421,6421,Free,0.0,Concorrência,2026-01-02
+976,6430,6430,Universitário,11.9,Preço,2025-12-28
+977,6463,6463,Free,0.0,Pouco uso,2026-03-03
+978,6465,6465,Premium Individual,21.9,Problemas técnicos,2026-05-22
+979,6475,6475,Premium Duo,27.9,Concorrência,2026-06-03
+980,6477,6477,Free,0.0,Problemas técnicos,2024-11-13
+981,6495,6495,Free,0.0,Pouco uso,2026-05-10
+982,6518,6518,Premium Individual,21.9,Concorrência,2026-02-16
+983,6520,6520,Free,0.0,Problemas técnicos,2026-06-01
+984,6522,6522,Free,0.0,Preço,2025-05-09
+985,6526,6526,Free,0.0,Problemas técnicos,2025-02-03
+986,6527,6527,Free,0.0,Pouco uso,2026-04-28
+987,6528,6528,Universitário,11.9,Pouco uso,2025-04-23
+988,6530,6530,Premium Individual,21.9,Outros,2025-12-10
+989,6536,6536,Free,0.0,Pouco uso,2024-07-08
+990,6544,6544,Universitário,11.9,Pouco uso,2024-04-24
+991,6547,6547,Free,0.0,Outros,2026-05-15
+992,6557,6557,Universitário,11.9,Preço,2025-03-04
+993,6559,6559,Free,0.0,Preço,2025-03-27
+994,6563,6563,Free,0.0,Concorrência,2025-10-13
+995,6566,6566,Premium Individual,21.9,Concorrência,2025-12-22
+996,6574,6574,Premium Individual,21.9,Outros,2025-10-28
+997,6583,6583,Premium Individual,21.9,Preço,2026-02-01
+998,6585,6585,Premium Individual,21.9,Preço,2026-02-18
+999,6596,6596,Premium Individual,21.9,Problemas técnicos,2024-09-12
+1000,6600,6600,Premium Individual,21.9,Preço,2026-03-04
+1001,6611,6611,Free,0.0,Preço,2026-03-18
+1002,6623,6623,Free,0.0,Preço,2025-08-30
+1003,6634,6634,Premium Individual,21.9,Concorrência,2025-03-24
+1004,6636,6636,Premium Individual,21.9,Outros,2025-10-29
+1005,6640,6640,Free,0.0,Preço,2025-07-09
+1006,6645,6645,Free,0.0,Preço,2025-06-14
+1007,6656,6656,Premium Individual,21.9,Preço,2026-01-06
+1008,6661,6661,Premium Individual,21.9,Concorrência,2024-10-13
+1009,6665,6665,Premium Individual,21.9,Concorrência,2026-03-04
+1010,6674,6674,Premium Individual,21.9,Preço,2026-02-19
+1011,6691,6691,Free,0.0,Concorrência,2024-12-26
+1012,6693,6693,Free,0.0,Concorrência,2025-12-30
+1013,6713,6713,Free,0.0,Outros,2026-01-03
+1014,6714,6714,Premium Individual,21.9,Preço,2026-01-11
+1015,6730,6730,Premium Individual,21.9,Concorrência,2025-12-10
+1016,6738,6738,Universitário,11.9,Pouco uso,2025-10-25
+1017,6739,6739,Premium Individual,21.9,Pouco uso,2025-02-05
+1018,6749,6749,Premium Individual,21.9,Concorrência,2025-07-18
+1019,6751,6751,Premium Individual,21.9,Preço,2024-12-15
+1020,6755,6755,Premium Individual,21.9,Preço,2026-02-23
+1021,6767,6767,Universitário,11.9,Preço,2025-01-25
+1022,6772,6772,Universitário,11.9,Concorrência,2026-01-27
+1023,6782,6782,Free,0.0,Concorrência,2025-09-16
+1024,6785,6785,Free,0.0,Preço,2026-02-10
+1025,6787,6787,Free,0.0,Preço,2024-08-22
+1026,6821,6821,Free,0.0,Preço,2025-10-05
+1027,6826,6826,Premium Individual,21.9,Preço,2026-05-17
+1028,6830,6830,Premium Individual,21.9,Preço,2025-06-20
+1029,6850,6850,Premium Individual,21.9,Concorrência,2026-01-28
+1030,6852,6852,Free,0.0,Pouco uso,2026-05-22
+1031,6855,6855,Premium Individual,21.9,Concorrência,2026-01-19
+1032,6861,6861,Premium Individual,21.9,Concorrência,2025-12-27
+1033,6862,6862,Free,0.0,Preço,2026-03-07
+1034,6863,6863,Premium Individual,21.9,Problemas técnicos,2026-04-11
+1035,6873,6873,Free,0.0,Pouco uso,2025-06-11
+1036,6878,6878,Premium Família,34.9,Problemas técnicos,2025-11-21
+1037,6885,6885,Premium Individual,21.9,Outros,2025-06-23
+1038,6889,6889,Universitário,11.9,Preço,2025-08-01
+1039,6896,6896,Free,0.0,Pouco uso,2024-12-21
+1040,6906,6906,Free,0.0,Preço,2026-04-30
+1041,6907,6907,Free,0.0,Problemas técnicos,2025-10-25
+1042,6908,6908,Free,0.0,Preço,2026-05-26
+1043,6916,6916,Free,0.0,Concorrência,2025-08-02
+1044,6920,6920,Free,0.0,Preço,2026-05-24
+1045,6934,6934,Free,0.0,Preço,2026-05-19
+1046,6937,6937,Free,0.0,Concorrência,2026-02-04
+1047,6942,6942,Free,0.0,Pouco uso,2025-02-28
+1048,6955,6955,Free,0.0,Pouco uso,2025-08-19
+1049,6957,6957,Free,0.0,Problemas técnicos,2025-11-11
+1050,6958,6958,Premium Individual,21.9,Preço,2024-12-10
+1051,6962,6962,Premium Individual,21.9,Preço,2026-05-11
+1052,6970,6970,Premium Individual,21.9,Concorrência,2026-05-14
+1053,6976,6976,Free,0.0,Outros,2025-04-25
+1054,6977,6977,Premium Individual,21.9,Concorrência,2026-02-25
+1055,6987,6987,Premium Individual,21.9,Preço,2026-05-31
+1056,6999,6999,Free,0.0,Preço,2025-06-11
+1057,7004,7004,Universitário,11.9,Concorrência,2026-01-30
+1058,7011,7011,Free,0.0,Problemas técnicos,2025-09-03
+1059,7013,7013,Free,0.0,Preço,2025-07-23
+1060,7014,7014,Free,0.0,Pouco uso,2025-12-29
+1061,7015,7015,Free,0.0,Pouco uso,2024-11-02
+1062,7020,7020,Premium Individual,21.9,Concorrência,2024-11-15
+1063,7022,7022,Free,0.0,Preço,2025-09-10
+1064,7024,7024,Free,0.0,Concorrência,2025-09-04
+1065,7025,7025,Premium Individual,21.9,Concorrência,2026-05-18
+1066,7029,7029,Free,0.0,Preço,2024-12-31
+1067,7031,7031,Premium Duo,27.9,Pouco uso,2026-05-14
+1068,7036,7036,Free,0.0,Preço,2024-10-24
+1069,7081,7081,Premium Individual,21.9,Pouco uso,2025-08-21
+1070,7085,7085,Free,0.0,Pouco uso,2025-09-25
+1071,7100,7100,Free,0.0,Concorrência,2026-05-22
+1072,7104,7104,Free,0.0,Pouco uso,2025-05-11
+1073,7105,7105,Free,0.0,Concorrência,2025-01-22
+1074,7107,7107,Premium Individual,21.9,Concorrência,2025-07-21
+1075,7111,7111,Free,0.0,Concorrência,2026-05-12
+1076,7118,7118,Premium Duo,27.9,Pouco uso,2025-12-31
+1077,7127,7127,Free,0.0,Preço,2025-10-01
+1078,7130,7130,Premium Individual,21.9,Preço,2026-03-15
+1079,7136,7136,Premium Família,34.9,Problemas técnicos,2024-05-01
+1080,7158,7158,Free,0.0,Problemas técnicos,2025-11-28
+1081,7183,7183,Premium Individual,21.9,Pouco uso,2026-02-16
+1082,7189,7189,Free,0.0,Pouco uso,2025-03-26
+1083,7195,7195,Free,0.0,Concorrência,2026-06-03
+1084,7200,7200,Premium Individual,21.9,Concorrência,2025-12-14
+1085,7202,7202,Free,0.0,Preço,2024-10-15
+1086,7205,7205,Universitário,11.9,Preço,2026-05-27
+1087,7211,7211,Premium Individual,21.9,Problemas técnicos,2025-11-27
+1088,7218,7218,Universitário,11.9,Pouco uso,2026-03-11
+1089,7236,7236,Free,0.0,Concorrência,2024-10-09
+1090,7238,7238,Premium Individual,21.9,Preço,2026-02-16
+1091,7248,7248,Free,0.0,Concorrência,2025-10-13
+1092,7263,7263,Free,0.0,Preço,2026-01-17
+1093,7269,7269,Free,0.0,Preço,2026-03-12
+1094,7273,7273,Free,0.0,Concorrência,2026-04-09
+1095,7277,7277,Premium Individual,21.9,Preço,2024-07-13
+1096,7293,7293,Premium Individual,21.9,Pouco uso,2025-03-22
+1097,7300,7300,Universitário,11.9,Concorrência,2025-09-07
+1098,7321,7321,Free,0.0,Preço,2025-12-09
+1099,7325,7325,Premium Individual,21.9,Pouco uso,2025-11-28
+1100,7326,7326,Free,0.0,Outros,2025-07-15
+1101,7331,7331,Free,0.0,Preço,2026-04-06
+1102,7342,7342,Free,0.0,Concorrência,2026-03-20
+1103,7347,7347,Universitário,11.9,Preço,2026-02-20
+1104,7348,7348,Premium Duo,27.9,Concorrência,2024-08-19
+1105,7363,7363,Free,0.0,Problemas técnicos,2025-04-21
+1106,7373,7373,Premium Individual,21.9,Pouco uso,2024-11-15
+1107,7389,7389,Free,0.0,Concorrência,2025-09-15
+1108,7403,7403,Free,0.0,Concorrência,2026-03-21
+1109,7404,7404,Free,0.0,Problemas técnicos,2025-09-09
+1110,7407,7407,Free,0.0,Problemas técnicos,2026-05-13
+1111,7412,7412,Free,0.0,Preço,2025-07-20
+1112,7423,7423,Free,0.0,Concorrência,2025-03-20
+1113,7431,7431,Free,0.0,Problemas técnicos,2025-07-11
+1114,7437,7437,Free,0.0,Problemas técnicos,2024-05-15
+1115,7448,7448,Free,0.0,Concorrência,2025-12-07
+1116,7458,7458,Premium Individual,21.9,Outros,2024-11-25
+1117,7468,7468,Free,0.0,Preço,2026-05-31
+1118,7469,7469,Free,0.0,Outros,2024-04-09
+1119,7474,7474,Free,0.0,Problemas técnicos,2026-01-08
+1120,7477,7477,Free,0.0,Pouco uso,2024-10-29
+1121,7492,7492,Premium Individual,21.9,Concorrência,2025-04-28
+1122,7495,7495,Premium Família,34.9,Pouco uso,2026-04-30
+1123,7497,7497,Free,0.0,Pouco uso,2026-01-26
+1124,7512,7512,Free,0.0,Problemas técnicos,2025-06-07
+1125,7513,7513,Premium Individual,21.9,Pouco uso,2024-05-14
+1126,7516,7516,Free,0.0,Preço,2026-05-20
+1127,7525,7525,Free,0.0,Preço,2025-07-29
+1128,7528,7528,Free,0.0,Concorrência,2026-05-24
+1129,7530,7530,Free,0.0,Preço,2025-02-21
+1130,7543,7543,Premium Individual,21.9,Concorrência,2024-12-12
+1131,7544,7544,Free,0.0,Concorrência,2026-06-01
+1132,7546,7546,Free,0.0,Preço,2026-03-03
+1133,7548,7548,Premium Duo,27.9,Preço,2025-07-29
+1134,7557,7557,Free,0.0,Concorrência,2024-07-09
+1135,7560,7560,Premium Individual,21.9,Preço,2025-11-15
+1136,7563,7563,Premium Individual,21.9,Preço,2026-03-04
+1137,7565,7565,Universitário,11.9,Problemas técnicos,2025-09-16
+1138,7566,7566,Free,0.0,Pouco uso,2026-01-08
+1139,7576,7576,Free,0.0,Outros,2025-11-11
+1140,7591,7591,Free,0.0,Preço,2024-06-23
+1141,7603,7603,Free,0.0,Problemas técnicos,2025-11-16
+1142,7615,7615,Free,0.0,Preço,2026-05-14
+1143,7617,7617,Free,0.0,Problemas técnicos,2026-05-24
+1144,7618,7618,Premium Individual,21.9,Pouco uso,2025-11-28
+1145,7626,7626,Free,0.0,Preço,2026-05-12
+1146,7642,7642,Free,0.0,Preço,2026-04-11
+1147,7646,7646,Premium Individual,21.9,Outros,2026-03-05
+1148,7649,7649,Universitário,11.9,Concorrência,2025-05-03
+1149,7656,7656,Free,0.0,Concorrência,2026-03-06
+1150,7660,7660,Free,0.0,Outros,2024-07-02
+1151,7663,7663,Free,0.0,Concorrência,2026-04-04
+1152,7673,7673,Premium Individual,21.9,Concorrência,2024-08-28
+1153,7679,7679,Free,0.0,Preço,2025-08-29
+1154,7685,7685,Free,0.0,Concorrência,2024-10-11
+1155,7694,7694,Free,0.0,Concorrência,2026-01-03
+1156,7702,7702,Free,0.0,Outros,2025-10-13
+1157,7711,7711,Premium Individual,21.9,Preço,2025-01-19
+1158,7716,7716,Premium Individual,21.9,Concorrência,2025-09-22
+1159,7729,7729,Universitário,11.9,Preço,2025-10-16
+1160,7732,7732,Free,0.0,Preço,2024-09-23
+1161,7742,7742,Premium Individual,21.9,Concorrência,2025-08-07
+1162,7743,7743,Free,0.0,Preço,2026-04-02
+1163,7755,7755,Free,0.0,Pouco uso,2025-05-01
+1164,7766,7766,Free,0.0,Concorrência,2025-04-24
+1165,7780,7780,Free,0.0,Concorrência,2026-01-28
+1166,7781,7781,Premium Individual,21.9,Concorrência,2025-07-05
+1167,7786,7786,Free,0.0,Preço,2026-03-27
+1168,7788,7788,Premium Individual,21.9,Preço,2026-02-14
+1169,7790,7790,Free,0.0,Preço,2024-09-08
+1170,7793,7793,Free,0.0,Preço,2026-01-05
+1171,7796,7796,Free,0.0,Concorrência,2026-01-09
+1172,7797,7797,Premium Individual,21.9,Preço,2024-09-29
+1173,7801,7801,Premium Individual,21.9,Problemas técnicos,2026-01-22
+1174,7814,7814,Free,0.0,Concorrência,2026-02-03
+1175,7821,7821,Universitário,11.9,Preço,2025-04-23
+1176,7823,7823,Premium Individual,21.9,Concorrência,2025-01-10
+1177,7826,7826,Free,0.0,Pouco uso,2024-04-22
+1178,7842,7842,Free,0.0,Preço,2026-04-22
+1179,7843,7843,Free,0.0,Pouco uso,2025-06-28
+1180,7844,7844,Free,0.0,Preço,2025-09-01
+1181,7849,7849,Free,0.0,Outros,2024-10-25
+1182,7857,7857,Universitário,11.9,Pouco uso,2024-09-07
+1183,7872,7872,Free,0.0,Outros,2025-02-16
+1184,7875,7875,Free,0.0,Concorrência,2026-04-22
+1185,7880,7880,Universitário,11.9,Preço,2025-09-24
+1186,7883,7883,Free,0.0,Concorrência,2025-07-29
+1187,7888,7888,Premium Individual,21.9,Pouco uso,2025-10-22
+1188,7890,7890,Free,0.0,Outros,2025-08-25
+1189,7895,7895,Free,0.0,Preço,2026-05-20
+1190,7897,7897,Free,0.0,Problemas técnicos,2026-04-01
+1191,7898,7898,Free,0.0,Pouco uso,2026-03-18
+1192,7900,7900,Free,0.0,Concorrência,2026-02-13
+1193,7907,7907,Premium Individual,21.9,Concorrência,2026-05-31
+1194,7921,7921,Premium Individual,21.9,Concorrência,2025-10-10
+1195,7924,7924,Premium Duo,27.9,Concorrência,2026-05-20
+1196,7928,7928,Free,0.0,Concorrência,2024-03-26
+1197,7930,7930,Free,0.0,Preço,2024-12-30
+1198,7941,7941,Free,0.0,Preço,2025-05-10
+1199,7944,7944,Free,0.0,Preço,2026-04-27
+1200,7947,7947,Free,0.0,Concorrência,2025-10-26
+1201,7948,7948,Premium Individual,21.9,Outros,2025-09-13
+1202,7949,7949,Free,0.0,Problemas técnicos,2026-03-21
+1203,7953,7953,Free,0.0,Preço,2025-07-07
+1204,7955,7955,Premium Individual,21.9,Preço,2026-03-31
+1205,7957,7957,Premium Individual,21.9,Problemas técnicos,2026-05-28
+1206,7960,7960,Free,0.0,Preço,2026-02-23
+1207,7961,7961,Free,0.0,Preço,2024-12-18
+1208,7967,7967,Premium Individual,21.9,Concorrência,2026-03-18
+1209,7986,7986,Premium Individual,21.9,Concorrência,2025-05-19
+1210,7995,7995,Free,0.0,Pouco uso,2023-08-17
+1211,8011,8011,Free,0.0,Problemas técnicos,2026-03-29
+1212,8017,8017,Free,0.0,Preço,2024-07-24
+1213,8024,8024,Free,0.0,Concorrência,2025-12-15
+1214,8025,8025,Free,0.0,Preço,2026-04-20
+1215,8039,8039,Free,0.0,Pouco uso,2026-06-02
+1216,8070,8070,Free,0.0,Preço,2025-09-20
+1217,8081,8081,Free,0.0,Pouco uso,2024-12-05
+1218,8089,8089,Free,0.0,Concorrência,2025-10-11
+1219,8094,8094,Free,0.0,Preço,2024-02-17
+1220,8099,8099,Free,0.0,Problemas técnicos,2025-02-04
+1221,8109,8109,Free,0.0,Preço,2024-10-03
+1222,8115,8115,Premium Duo,27.9,Outros,2026-04-24
+1223,8117,8117,Free,0.0,Preço,2025-11-21
+1224,8126,8126,Free,0.0,Concorrência,2026-04-28
+1225,8128,8128,Premium Individual,21.9,Concorrência,2026-03-29
+1226,8138,8138,Free,0.0,Preço,2026-04-25
+1227,8155,8155,Premium Individual,21.9,Concorrência,2026-01-18
+1228,8157,8157,Free,0.0,Concorrência,2026-05-18
+1229,8164,8164,Free,0.0,Pouco uso,2025-03-20
+1230,8166,8166,Free,0.0,Concorrência,2025-06-10
+1231,8170,8170,Premium Individual,21.9,Concorrência,2026-02-10
+1232,8175,8175,Premium Individual,21.9,Preço,2024-07-22
+1233,8177,8177,Free,0.0,Preço,2026-03-29
+1234,8181,8181,Free,0.0,Preço,2026-03-29
+1235,8182,8182,Free,0.0,Outros,2025-02-18
+1236,8185,8185,Premium Duo,27.9,Pouco uso,2025-07-01
+1237,8191,8191,Premium Individual,21.9,Preço,2026-05-13
+1238,8197,8197,Free,0.0,Preço,2025-11-30
+1239,8201,8201,Free,0.0,Problemas técnicos,2026-04-03
+1240,8214,8214,Free,0.0,Preço,2025-01-14
+1241,8217,8217,Premium Individual,21.9,Concorrência,2025-12-18
+1242,8222,8222,Free,0.0,Pouco uso,2025-09-07
+1243,8227,8227,Premium Individual,21.9,Problemas técnicos,2024-09-22
+1244,8236,8236,Premium Individual,21.9,Problemas técnicos,2025-07-31
+1245,8237,8237,Free,0.0,Preço,2026-05-13
+1246,8252,8252,Premium Duo,27.9,Pouco uso,2025-11-26
+1247,8257,8257,Free,0.0,Preço,2026-03-16
+1248,8258,8258,Free,0.0,Preço,2024-09-18
+1249,8271,8271,Free,0.0,Preço,2025-05-12
+1250,8275,8275,Free,0.0,Outros,2026-03-27
+1251,8279,8279,Free,0.0,Concorrência,2025-11-30
+1252,8294,8294,Free,0.0,Preço,2026-01-30
+1253,8295,8295,Premium Individual,21.9,Preço,2026-04-28
+1254,8298,8298,Free,0.0,Pouco uso,2026-01-15
+1255,8303,8303,Free,0.0,Outros,2026-05-26
+1256,8308,8308,Premium Individual,21.9,Preço,2025-05-29
+1257,8316,8316,Premium Duo,27.9,Outros,2026-04-05
+1258,8317,8317,Free,0.0,Preço,2026-05-04
+1259,8327,8327,Free,0.0,Preço,2025-10-18
+1260,8330,8330,Premium Família,34.9,Pouco uso,2026-02-05
+1261,8342,8342,Free,0.0,Preço,2025-02-24
+1262,8352,8352,Premium Individual,21.9,Pouco uso,2025-04-28
+1263,8354,8354,Free,0.0,Preço,2026-05-25
+1264,8355,8355,Free,0.0,Concorrência,2025-07-08
+1265,8361,8361,Free,0.0,Pouco uso,2026-04-04
+1266,8373,8373,Premium Individual,21.9,Preço,2025-08-16
+1267,8392,8392,Free,0.0,Concorrência,2025-03-20
+1268,8405,8405,Premium Individual,21.9,Concorrência,2026-01-05
+1269,8407,8407,Free,0.0,Preço,2026-04-07
+1270,8432,8432,Universitário,11.9,Concorrência,2025-08-16
+1271,8433,8433,Premium Individual,21.9,Problemas técnicos,2026-02-12
+1272,8437,8437,Premium Duo,27.9,Preço,2026-05-31
+1273,8443,8443,Free,0.0,Pouco uso,2026-05-14
+1274,8444,8444,Free,0.0,Pouco uso,2026-05-10
+1275,8455,8455,Free,0.0,Preço,2026-01-31
+1276,8462,8462,Premium Individual,21.9,Pouco uso,2026-05-04
+1277,8467,8467,Universitário,11.9,Preço,2025-02-18
+1278,8481,8481,Free,0.0,Problemas técnicos,2026-05-19
+1279,8495,8495,Free,0.0,Preço,2025-04-29
+1280,8498,8498,Free,0.0,Preço,2026-02-17
+1281,8507,8507,Free,0.0,Problemas técnicos,2026-01-15
+1282,8508,8508,Premium Individual,21.9,Concorrência,2025-07-30
+1283,8521,8521,Free,0.0,Concorrência,2025-01-30
+1284,8531,8531,Free,0.0,Outros,2026-04-16
+1285,8536,8536,Free,0.0,Outros,2025-08-11
+1286,8542,8542,Free,0.0,Pouco uso,2025-05-28
+1287,8551,8551,Free,0.0,Preço,2025-06-25
+1288,8560,8560,Premium Individual,21.9,Concorrência,2025-06-27
+1289,8570,8570,Free,0.0,Preço,2026-03-05
+1290,8574,8574,Universitário,11.9,Preço,2023-08-26
+1291,8575,8575,Premium Duo,27.9,Concorrência,2026-03-29
+1292,8578,8578,Premium Individual,21.9,Pouco uso,2025-05-23
+1293,8584,8584,Free,0.0,Concorrência,2026-04-23
+1294,8595,8595,Free,0.0,Outros,2025-09-18
+1295,8611,8611,Free,0.0,Preço,2025-05-18
+1296,8619,8619,Free,0.0,Concorrência,2026-05-20
+1297,8649,8649,Premium Individual,21.9,Concorrência,2025-12-06
+1298,8658,8658,Free,0.0,Preço,2024-12-19
+1299,8662,8662,Free,0.0,Concorrência,2025-12-25
+1300,8663,8663,Free,0.0,Preço,2025-11-05
+1301,8674,8674,Premium Individual,21.9,Concorrência,2024-11-19
+1302,8676,8676,Free,0.0,Concorrência,2026-05-20
+1303,8679,8679,Premium Família,34.9,Pouco uso,2026-04-25
+1304,8689,8689,Free,0.0,Pouco uso,2025-11-01
+1305,8707,8707,Premium Individual,21.9,Problemas técnicos,2026-04-30
+1306,8711,8711,Free,0.0,Outros,2025-11-05
+1307,8715,8715,Free,0.0,Concorrência,2026-05-24
+1308,8721,8721,Free,0.0,Concorrência,2025-08-23
+1309,8722,8722,Premium Individual,21.9,Problemas técnicos,2024-11-06
+1310,8729,8729,Premium Individual,21.9,Concorrência,2026-02-09
+1311,8731,8731,Premium Individual,21.9,Pouco uso,2025-02-19
+1312,8738,8738,Premium Individual,21.9,Pouco uso,2025-06-05
+1313,8739,8739,Free,0.0,Pouco uso,2024-10-16
+1314,8749,8749,Universitário,11.9,Concorrência,2026-04-08
+1315,8769,8769,Free,0.0,Outros,2026-02-19
+1316,8772,8772,Free,0.0,Problemas técnicos,2024-09-02
+1317,8779,8779,Free,0.0,Preço,2025-08-02
+1318,8780,8780,Free,0.0,Preço,2025-11-25
+1319,8792,8792,Premium Individual,21.9,Preço,2026-04-25
+1320,8794,8794,Free,0.0,Pouco uso,2025-01-05
+1321,8799,8799,Premium Individual,21.9,Concorrência,2025-08-03
+1322,8800,8800,Free,0.0,Preço,2024-12-04
+1323,8806,8806,Premium Duo,27.9,Concorrência,2025-05-07
+1324,8810,8810,Free,0.0,Concorrência,2025-12-29
+1325,8811,8811,Free,0.0,Problemas técnicos,2025-07-25
+1326,8815,8815,Premium Individual,21.9,Preço,2025-05-02
+1327,8820,8820,Premium Duo,27.9,Outros,2026-01-07
+1328,8821,8821,Free,0.0,Pouco uso,2025-03-01
+1329,8828,8828,Free,0.0,Preço,2025-03-06
+1330,8830,8830,Free,0.0,Pouco uso,2026-04-01
+1331,8836,8836,Free,0.0,Preço,2026-05-23
+1332,8846,8846,Free,0.0,Preço,2026-02-13
+1333,8856,8856,Universitário,11.9,Pouco uso,2026-04-06
+1334,8857,8857,Free,0.0,Concorrência,2024-08-27
+1335,8859,8859,Premium Individual,21.9,Preço,2025-11-13
+1336,8862,8862,Universitário,11.9,Preço,2026-05-23
+1337,8866,8866,Premium Individual,21.9,Preço,2026-05-27
+1338,8872,8872,Premium Individual,21.9,Pouco uso,2024-10-14
+1339,8873,8873,Free,0.0,Outros,2025-08-21
+1340,8881,8881,Free,0.0,Preço,2025-10-29
+1341,8885,8885,Free,0.0,Problemas técnicos,2025-05-05
+1342,8886,8886,Universitário,11.9,Concorrência,2024-06-01
+1343,8887,8887,Free,0.0,Pouco uso,2026-05-16
+1344,8889,8889,Free,0.0,Problemas técnicos,2024-07-19
+1345,8902,8902,Free,0.0,Preço,2026-03-14
+1346,8907,8907,Free,0.0,Preço,2025-01-13
+1347,8917,8917,Free,0.0,Preço,2025-08-12
+1348,8919,8919,Free,0.0,Preço,2025-10-18
+1349,8925,8925,Premium Individual,21.9,Preço,2025-06-24
+1350,8932,8932,Free,0.0,Outros,2025-02-10
+1351,8940,8940,Universitário,11.9,Outros,2026-04-08
+1352,8946,8946,Free,0.0,Pouco uso,2025-10-31
+1353,8950,8950,Free,0.0,Problemas técnicos,2025-09-17
+1354,8952,8952,Premium Individual,21.9,Problemas técnicos,2025-12-14
+1355,8955,8955,Free,0.0,Problemas técnicos,2026-04-19
+1356,8971,8971,Premium Individual,21.9,Problemas técnicos,2025-07-11
+1357,8974,8974,Free,0.0,Concorrência,2025-08-15
+1358,9000,9000,Free,0.0,Pouco uso,2026-04-02
+1359,9006,9006,Premium Família,34.9,Pouco uso,2024-10-25
+1360,9010,9010,Premium Duo,27.9,Preço,2025-11-08
+1361,9013,9013,Premium Individual,21.9,Pouco uso,2024-11-14
+1362,9020,9020,Free,0.0,Concorrência,2023-12-08
+1363,9022,9022,Free,0.0,Preço,2024-09-22
+1364,9024,9024,Free,0.0,Pouco uso,2025-11-12
+1365,9027,9027,Free,0.0,Preço,2025-10-25
+1366,9031,9031,Free,0.0,Pouco uso,2026-04-07
+1367,9034,9034,Universitário,11.9,Pouco uso,2024-12-21
+1368,9040,9040,Free,0.0,Pouco uso,2025-08-04
+1369,9044,9044,Free,0.0,Concorrência,2024-08-04
+1370,9046,9046,Premium Individual,21.9,Concorrência,2023-10-06
+1371,9049,9049,Premium Individual,21.9,Pouco uso,2025-04-26
+1372,9060,9060,Free,0.0,Pouco uso,2024-09-14
+1373,9061,9061,Free,0.0,Pouco uso,2024-07-23
+1374,9063,9063,Free,0.0,Concorrência,2026-03-07
+1375,9068,9068,Universitário,11.9,Preço,2025-08-01
+1376,9078,9078,Free,0.0,Outros,2026-02-19
+1377,9079,9079,Free,0.0,Preço,2024-10-12
+1378,9084,9084,Premium Individual,21.9,Concorrência,2025-09-27
+1379,9094,9094,Free,0.0,Problemas técnicos,2025-09-13
+1380,9098,9098,Free,0.0,Preço,2024-11-16
+1381,9099,9099,Premium Duo,27.9,Concorrência,2026-02-14
+1382,9102,9102,Free,0.0,Outros,2026-01-20
+1383,9104,9104,Premium Individual,21.9,Pouco uso,2025-08-07
+1384,9110,9110,Free,0.0,Pouco uso,2026-03-05
+1385,9116,9116,Free,0.0,Concorrência,2026-01-25
+1386,9136,9136,Free,0.0,Preço,2026-06-01
+1387,9139,9139,Free,0.0,Problemas técnicos,2026-05-31
+1388,9152,9152,Premium Individual,21.9,Concorrência,2026-02-09
+1389,9163,9163,Premium Individual,21.9,Preço,2026-02-17
+1390,9170,9170,Free,0.0,Concorrência,2026-01-16
+1391,9176,9176,Premium Individual,21.9,Preço,2024-11-25
+1392,9183,9183,Free,0.0,Preço,2025-12-17
+1393,9186,9186,Free,0.0,Outros,2026-06-01
+1394,9187,9187,Free,0.0,Problemas técnicos,2026-05-28
+1395,9189,9189,Free,0.0,Pouco uso,2024-02-13
+1396,9190,9190,Premium Individual,21.9,Outros,2026-03-10
+1397,9193,9193,Premium Individual,21.9,Pouco uso,2026-01-01
+1398,9196,9196,Free,0.0,Outros,2025-03-04
+1399,9198,9198,Free,0.0,Preço,2026-02-05
+1400,9205,9205,Universitário,11.9,Concorrência,2025-12-03
+1401,9211,9211,Universitário,11.9,Preço,2025-08-07
+1402,9219,9219,Free,0.0,Concorrência,2025-10-30
+1403,9229,9229,Free,0.0,Preço,2025-08-29
+1404,9237,9237,Premium Individual,21.9,Pouco uso,2025-09-02
+1405,9241,9241,Universitário,11.9,Problemas técnicos,2026-05-13
+1406,9242,9242,Free,0.0,Preço,2024-10-20
+1407,9249,9249,Free,0.0,Concorrência,2026-02-27
+1408,9260,9260,Premium Individual,21.9,Pouco uso,2024-11-26
+1409,9265,9265,Premium Individual,21.9,Concorrência,2024-10-17
+1410,9266,9266,Free,0.0,Concorrência,2024-04-21
+1411,9271,9271,Premium Duo,27.9,Pouco uso,2025-06-09
+1412,9273,9273,Premium Individual,21.9,Preço,2025-10-13
+1413,9281,9281,Premium Individual,21.9,Preço,2026-06-03
+1414,9294,9294,Free,0.0,Preço,2025-03-18
+1415,9308,9308,Free,0.0,Preço,2024-05-19
+1416,9313,9313,Free,0.0,Pouco uso,2024-11-15
+1417,9314,9314,Universitário,11.9,Preço,2026-01-20
+1418,9320,9320,Free,0.0,Preço,2025-10-31
+1419,9339,9339,Free,0.0,Outros,2026-01-02
+1420,9348,9348,Free,0.0,Concorrência,2023-12-26
+1421,9382,9382,Premium Individual,21.9,Preço,2026-05-17
+1422,9389,9389,Premium Duo,27.9,Preço,2025-06-06
+1423,9390,9390,Free,0.0,Preço,2026-02-17
+1424,9418,9418,Free,0.0,Pouco uso,2026-02-28
+1425,9427,9427,Free,0.0,Outros,2026-06-03
+1426,9429,9429,Universitário,11.9,Pouco uso,2025-07-21
+1427,9432,9432,Premium Individual,21.9,Outros,2025-12-26
+1428,9437,9437,Premium Duo,27.9,Preço,2025-03-27
+1429,9446,9446,Universitário,11.9,Concorrência,2024-10-26
+1430,9456,9456,Premium Duo,27.9,Pouco uso,2026-05-20
+1431,9465,9465,Free,0.0,Preço,2026-01-03
+1432,9471,9471,Free,0.0,Preço,2025-11-02
+1433,9473,9473,Free,0.0,Preço,2026-02-14
+1434,9477,9477,Free,0.0,Pouco uso,2025-04-07
+1435,9480,9480,Premium Individual,21.9,Problemas técnicos,2025-07-05
+1436,9481,9481,Premium Individual,21.9,Problemas técnicos,2025-06-08
+1437,9482,9482,Free,0.0,Concorrência,2025-11-26
+1438,9489,9489,Universitário,11.9,Preço,2024-08-08
+1439,9495,9495,Premium Individual,21.9,Concorrência,2024-12-02
+1440,9506,9506,Free,0.0,Concorrência,2026-03-02
+1441,9512,9512,Free,0.0,Concorrência,2026-04-24
+1442,9515,9515,Free,0.0,Outros,2026-05-29
+1443,9520,9520,Premium Individual,21.9,Concorrência,2026-05-16
+1444,9521,9521,Free,0.0,Outros,2023-12-24
+1445,9528,9528,Premium Individual,21.9,Preço,2026-06-03
+1446,9533,9533,Universitário,11.9,Outros,2025-06-26
+1447,9535,9535,Free,0.0,Problemas técnicos,2025-07-02
+1448,9538,9538,Free,0.0,Pouco uso,2025-10-18
+1449,9573,9573,Free,0.0,Concorrência,2026-01-15
+1450,9574,9574,Premium Individual,21.9,Preço,2025-12-16
+1451,9580,9580,Free,0.0,Pouco uso,2026-04-13
+1452,9605,9605,Free,0.0,Concorrência,2026-03-03
+1453,9612,9612,Free,0.0,Preço,2026-01-05
+1454,9613,9613,Free,0.0,Preço,2024-05-01
+1455,9615,9615,Free,0.0,Preço,2025-06-28
+1456,9619,9619,Free,0.0,Preço,2026-01-12
+1457,9633,9633,Free,0.0,Preço,2026-05-20
+1458,9635,9635,Free,0.0,Pouco uso,2026-04-03
+1459,9644,9644,Free,0.0,Pouco uso,2026-03-16
+1460,9645,9645,Free,0.0,Preço,2026-05-05
+1461,9646,9646,Free,0.0,Concorrência,2026-01-10
+1462,9663,9663,Premium Individual,21.9,Concorrência,2026-04-30
+1463,9664,9664,Free,0.0,Preço,2026-05-02
+1464,9691,9691,Premium Individual,21.9,Problemas técnicos,2024-06-20
+1465,9721,9721,Premium Individual,21.9,Preço,2026-04-04
+1466,9722,9722,Free,0.0,Pouco uso,2026-05-31
+1467,9745,9745,Free,0.0,Preço,2024-04-25
+1468,9748,9748,Free,0.0,Concorrência,2025-02-14
+1469,9750,9750,Premium Individual,21.9,Preço,2026-05-20
+1470,9753,9753,Free,0.0,Pouco uso,2026-02-13
+1471,9761,9761,Free,0.0,Concorrência,2025-09-21
+1472,9767,9767,Free,0.0,Problemas técnicos,2025-02-04
+1473,9770,9770,Free,0.0,Preço,2026-01-15
+1474,9778,9778,Free,0.0,Problemas técnicos,2026-03-02
+1475,9789,9789,Premium Individual,21.9,Concorrência,2025-02-23
+1476,9805,9805,Universitário,11.9,Concorrência,2026-02-05
+1477,9809,9809,Free,0.0,Pouco uso,2025-11-23
+1478,9813,9813,Premium Individual,21.9,Problemas técnicos,2026-06-03
+1479,9816,9816,Free,0.0,Concorrência,2026-05-11
+1480,9823,9823,Free,0.0,Outros,2025-07-17
+1481,9826,9826,Free,0.0,Concorrência,2026-04-07
+1482,9841,9841,Universitário,11.9,Outros,2026-05-06
+1483,9843,9843,Premium Individual,21.9,Concorrência,2025-07-10
+1484,9847,9847,Universitário,11.9,Concorrência,2025-08-29
+1485,9851,9851,Free,0.0,Preço,2026-02-09
+1486,9855,9855,Premium Individual,21.9,Concorrência,2025-09-15
+1487,9865,9865,Free,0.0,Outros,2024-10-13
+1488,9869,9869,Premium Individual,21.9,Concorrência,2026-04-13
+1489,9876,9876,Premium Individual,21.9,Pouco uso,2025-11-29
+1490,9880,9880,Free,0.0,Preço,2025-11-29
+1491,9883,9883,Free,0.0,Concorrência,2025-12-29
+1492,9886,9886,Premium Individual,21.9,Preço,2026-04-23
+1493,9889,9889,Free,0.0,Pouco uso,2026-01-14
+1494,9893,9893,Free,0.0,Pouco uso,2026-02-28
+1495,9896,9896,Premium Família,34.9,Concorrência,2025-08-28
+1496,9897,9897,Premium Individual,21.9,Problemas técnicos,2024-06-13
+1497,9909,9909,Free,0.0,Concorrência,2025-10-21
+1498,9910,9910,Premium Individual,21.9,Concorrência,2025-04-14
+1499,9911,9911,Free,0.0,Preço,2025-02-20
+1500,9912,9912,Free,0.0,Concorrência,2025-08-24
+1501,9913,9913,Free,0.0,Preço,2025-02-11
+1502,9921,9921,Free,0.0,Concorrência,2025-04-22
+1503,9928,9928,Premium Duo,27.9,Outros,2026-05-12
+1504,9931,9931,Free,0.0,Preço,2026-05-23
+1505,9954,9954,Free,0.0,Pouco uso,2024-07-01
+1506,9956,9956,Free,0.0,Pouco uso,2026-03-11
+1507,9960,9960,Free,0.0,Preço,2026-04-06
+1508,9966,9966,Premium Individual,21.9,Outros,2025-03-28
+1509,9973,9973,Premium Duo,27.9,Concorrência,2024-06-08
+1510,9979,9979,Free,0.0,Concorrência,2024-07-25
+1511,9980,9980,Premium Individual,21.9,Problemas técnicos,2024-07-03
+1512,9982,9982,Free,0.0,Concorrência,2025-05-30
+1513,9983,9983,Premium Individual,21.9,Preço,2025-05-16
+1514,10000,10000,Free,0.0,Concorrência,2025-12-01
